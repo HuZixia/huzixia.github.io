@@ -4,10 +4,38 @@ layout: default
 
 <!-- 简历打印样式：仅打印时生效，隐藏博客框架元素，压缩排版为多页简历 -->
 <style media="print">
-  /* 刻意不写任何 @page 规则（包括 size 和 margin）：
-     Chrome/Edge 一旦检测到 @page 就会把「边距」标记为自定义，
-     而「页眉和页脚」复选框只在「边距 = 默认」时才出现，写了就消失。
-     纸张大小改由打印对话框手动选 A4（默认通常已是 A4）。 */
+  /* 打印页眉页脚：用 CSS Paged Media 的页面边距盒（margin box）生成，
+     完全不依赖浏览器打印面板里的「页眉和页脚」复选框（部分版本/套壳浏览器会隐藏它）。
+     Chrome/Edge 已支持 @top-* / @bottom-* 与 counter(page) / counter(pages)。
+     上下边距比原来略大，用于容纳页眉页脚，正文不会与之重叠。 */
+  @page {
+    size: A4;
+    margin: 16mm 12mm 14mm;
+    @top-left {
+      content: "胡紫霞 · 量化研究员 / 量化算法工程师";
+      font-size: 7.5pt;
+      color: #666;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    @top-right {
+      content: "个人简历";
+      font-size: 7.5pt;
+      color: #666;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    @bottom-left {
+      content: "https://huzixia.github.io/resume/";
+      font-size: 7.5pt;
+      color: #666;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    @bottom-right {
+      content: counter(page) " / " counter(pages);
+      font-size: 7.5pt;
+      color: #666;
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+  }
 
   /* 隐藏博客顶部 banner、导航、二维码 */
   .collection-head, .collection-title, .collection-info,
