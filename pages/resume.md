@@ -130,7 +130,7 @@ mindmap2: false
 <div style="line-height: 1.2; margin: 0;">
   <p><strong>量化研究（核心）：</strong>精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警；回测引擎、技术指标、论文复现、强化学习择时与绩效分析。</p>
   <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。</p>
-  <p><strong>机器学习与推荐：</strong>覆盖召回 / 排序 / 重排全链路，熟悉 ALS、Item2Vec、Swing、XGBoost、DeepFM、MMoE / PLE、Focal Loss、进化策略与 DDPG；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
+  <p><strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路 —— 召回（ALS / Item2Vec / Swing）、排序与多目标（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、强化学习（进化策略 / DDPG）；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
   <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造 / BLEU 评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling、LangGraph Agent 编排与多模态生成（Diffusion / TTS / DALL-E）。</p>
 </div>
 
