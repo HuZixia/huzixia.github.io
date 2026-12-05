@@ -2,6 +2,65 @@
 layout: default
 ---
 
+<!-- 简历打印样式：仅打印时生效，隐藏博客框架元素，压缩排版为多页简历 -->
+<style media="print">
+  @page { size: A4; margin: 12mm 13mm; }
+
+  /* 隐藏博客顶部 banner、导航、二维码 */
+  .collection-head, .collection-title, .collection-info,
+  header, .navbar, .site-header, .mobile-hidden,
+  /* 隐藏侧栏（搜索/标签云/文章导航/广告） */
+  .column.one-fourth, aside, #site_search, #search_results,
+  /* 隐藏网页交互与版权块 */
+  .comment, .comments, #gitalk-container, .gitment-container, .gt-container,
+  .share, .share-component, .content-header-ad, .content-footer-ad,
+  /* 文档信息块（浅蓝背景框） */
+  .article-content div[style*="deebf7"],
+  /* 隐藏页脚与统计 */
+  footer, .site-footer, .copyright, .visit-stat {
+    display: none !important;
+  }
+
+  /* 正文占满页宽 */
+  .container.content, .container, .columns, .column.three-fourths {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  /* 压缩排版 */
+  body { font-size: 9.5pt !important; line-height: 1.35 !important; color: #000 !important; }
+  .article-content { font-size: 9.5pt !important; line-height: 1.35 !important; }
+  .article-content h1, .article-content h2, .article-content h3, .article-content h4 {
+    margin: 0.5em 0 0.3em !important;
+    padding: 0 !important;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  .article-content h2 { font-size: 12pt !important; border-bottom: 1px solid #333 !important; }
+  .article-content h3 { font-size: 11pt !important; }
+  .article-content p, .article-content ul, .article-content ol { margin: 0.25em 0 !important; }
+  .article-content li { margin: 0.1em 0 !important; }
+  .article-content strong { color: #000 !important; }
+  .article-content a { color: #000 !important; text-decoration: none !important; }
+
+  /* 顶部个人装饰区（打字动画/badge/头像）在打印时隐藏：直接命中 align=center 容器 */
+  div[align="center"] { display: none !important; }
+
+  /* 分隔线紧凑 */
+  .article-content hr { margin: 0.6em 0 !important; border-color: #ccc !important; }
+
+  /* 项目块尽量不跨页断开 */
+  .article-content h3, .article-content h4 { page-break-after: avoid; }
+  .article-content li { page-break-inside: avoid; }
+
+  /* 打印时移除背景色、阴影，节省墨水并避免栅格化异常 */
+  * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body, .article-content, .markdown-body { background: #fff !important; box-shadow: none !important; }
+</style>
+
 <!--<script>-->
 <!--  MathJax = {-->
 <!--    tex: {-->
