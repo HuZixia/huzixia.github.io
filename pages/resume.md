@@ -81,8 +81,6 @@ mindmap2: false
 
 ## **荣誉奖项**
 
-[//]: # (---)
-
 <div style="display: flex; justify-content: space-between;">
   <div style="line-height: 1.2; margin: 0;">
     <p><strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）</p>
@@ -95,8 +93,8 @@ mindmap2: false
 ## **核心成果概览**
 
 <div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化投研（2025—至今，主攻方向）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 1.05 / MDD −18.0% / 102 期）；大盘择时区间超额 +46.4pp（沪深300 −32.4% 时策略 +14.0%）；ETF 波动率目标策略 2014—2026 年化 7.42% / Sharpe 0.83。全部收益标注回测 / 样本外口径与证据等级，不将回测等同于实盘能力。</p>
-  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款 +3%~30%、榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +23%~24%、人均毛利 +38%~61%。</p>
+  <p><strong>量化投研（2025—至今，主攻方向）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 1.05 / MDD −18.0% / 102 期）；Board 大盘择时（全区间净值口径）超额 +46.4pp（沪深300 −32.4% 时策略 +14.0%）；ModelQuant 风险开关实盘 30 批避险判断方向准确率 96.7%、下跌段账本超额 +21pp；ETF 波动率目标策略 2014—2026 年化 7.42% / Sharpe 0.83。全部收益标注回测 / 样本外 / 实盘口径与证据等级，不将回测等同于实盘能力。</p>
+  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +23%~24%、人均毛利 +38%~61%。</p>
   <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，为量化研究提供扎实的工程与统计基础。</p>
 </div>
 
@@ -120,7 +118,7 @@ mindmap2: false
 <div style="line-height: 1.2; margin: 0;">
   <p><strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，成体系运用时间衰减加权、因子 decay / 分状态检验、K 值单调性、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”为准则；建立样本外验证、不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
   <p><strong>从 0 到 1 的系统落地：</strong>主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成 Board / ModelQuant / AILaunch / AWatch 四个系统。</p>
-  <p><strong>业务指标转化：</strong>擅长把算法效果翻译成可验收的收益 —— 个股组合净超额 +14.2%、大盘择时超额 +46.4pp；进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%。</p>
+  <p><strong>业务指标转化：</strong>擅长把算法效果翻译成可验收的收益 —— 个股组合样本外净超额 +14.2%、Board 大盘择时（全区间净值）超额 +46.4pp、风险开关实盘下跌段超额 +21pp；进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%。</p>
   <p><strong>实验治理与工程化：</strong>设计指标体系与显著性检验（HAC / t 检验），以 P0 问题清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合；具备大模型微调、RAG 与 Agent 协作的工程落地能力。</p>
 </div>
 
@@ -133,36 +131,6 @@ mindmap2: false
   <p><strong>机器学习与推荐（延展）：</strong>覆盖召回 / 排序 / 重排全链路，熟悉 ALS、Item2Vec、Swing、XGBoost、DeepFM、MMoE / PLE、Focal Loss、进化策略与 DDPG；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
   <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）；RAG（LangChain / Chromadb）、Function Calling、LangGraph Agent 协作与多模态生成（Diffusion / TTS / DALL-E）。</p>
 </div>
-
-<!-- ## **论文信息** -->
-
-
-[//]: # (    <p><strong>2018 — CHINESE JOURNAL OF VETERINARY MEDICINE：</strong><a href="https://zsyz.cbpt.cnki.net/WKB3/WebPublication/paperDigest.aspx?paperID=14d834e7-83e8-40e6-a6da-fde80707572a">Research on Correlation between Drug Release Behavior of Ivermectin and Solubility of Medium</a></p>)
-[//]: # (    <p><strong>2013 — CHINA ANIMAL HEALTH INSPECTION：</strong><a href="https://zgdw.cbpt.cnki.net/WKD2/WebPublication/paperDigest.aspx?paperID=9885335d-bef2-482b-984d-21500d516f30">Preparation and trial application of yolk antibody of duck tembusu virus)
-
-<!-- 
-<div style="display: flex; justify-content: space-between;">
-  <div style="line-height: 1.2; margin: 0;">
-    <p><strong>2018 — CHINESE JOURNAL OF VETERINARY MEDICINE：</strong><a href="https://kns.cnki.net/kcms2/article/abstract?v=6RlcORkFSJTZqKQlc4bXGzDVxbOdy6Kj6UpbJqfOW_MCMGte9OznPsEA7l6r3ieFQG8rSJehEJZ7Yqp_y2DPyZQ2xOBZooFxesB230E2Ee_yLX917N1S_QZfm10ikln4pq9MQXAJwfk=&uniplatform=NZKPT&flag=copy">Research on Correlation between Drug Release Behavior of Ivermectin and Solubility of Medium</a></p>
-    <p><strong>2017 — DRUG DELIVERY（IF: 6.8）：</strong><a href="https://www.tandfonline.com/doi/full/10.1080/10717544.2017.1284945">Sustained release ivermectin-loaded solid lipid dispersion for subcutaneous delivery: in vitro and in vivo evaluation</a></p>
-    <p><strong>2013 — CHINA ANIMAL HEALTH INSPECTION：</strong><a href="https://kns.cnki.net/kcms2/article/abstract?v=6RlcORkFSJTfUCPU7BKtCcIPkdptbHAdck6k9ZgF_MlH9aQbUHCGUGrL-4C_1ULnxkZaKL925JzMtJYEe469f6hUwMqYj8MF9d14hfL4ozGJcOjsTNDDyNiJ30eLFGmO&uniplatform=NZKPT&flag=copy">Preparation and trial application of yolk antibody of duck tembusu virus
-</a></p>
-  </div>
-</div>
- -->
-
-
-
-<!-- 
-<div style="display: flex; justify-content: space-between;">
-  <div style="line-height: 1.2; margin: 0;">
-    <p><strong>2018 — CHINESE JOURNAL OF VETERINARY MEDICINE：</strong>Research on Correlation between Drug Release Behavior of Ivermectin and Solubility of Medium</p>
-    <p><strong>2017 — DRUG DELIVERY（IF: 6.8）：</strong>Sustained release ivermectin-loaded solid lipid dispersion for subcutaneous delivery: in vitro and in vivo evaluation</p>
-    <p><strong>2013 — CHINA ANIMAL HEALTH INSPECTION：</strong>Preparation and trial application of yolk antibody of duck tembusu virus</p>
-  </div>
-</div> -->
-
-
 
 ---
 
@@ -203,10 +171,10 @@ p { margin-bottom: 0.8em; }
   - **市场环境拆解（下跌 +22.3% / 震荡 +21.1% / 上涨 +0.4%）：** 按阶段分层定位“防守型 alpha”——下跌期年化超额 +22.3%（IR 1.88）、震荡 +21.1%（IR 1.89），上涨市零超额如实标注；年度复利 10 年 8 年为正（2018 年基准 −21.9% 时净 +15.8%）；风格归因显示收益来自低动量 / 低流动性组，规模暴露 2017→2024 由 +0.64 轮动至 −0.62，不是静态小市值 beta。
   - **大盘风险开关（独立模型，与项目一的择时区分）：** 发现“收益方向不可预测（IC≈0）但波动可预测（IC +0.395）”，据此把模型定位为波动率风险开关而非收益引擎；信号平滑后平均仓位敞口 46.4%、12/12 个自然年回撤不超过基准（2015 年空仓 99% 躲过 −29.7%）；用 git worktree 建 AB 平行臂保留历史版本完整链路对照（OOS 568 天 IC +0.152 / 超额 +8.9% / Sharpe 0.98），固定资金账本在基准 −12.2% 的**单一下跌段**实现 +8.8%（**超额 +21pp**，与项目一全区间 +46.4pp 口径不同、不可直接比较）。
   - **板块轮动与成本边界（IC 0.043 / HAC t=7.76）：** 98 个行业 5 日截面排序、多空年化 +9.5% / Sharpe 0.91；通过成本阶梯实验量化可交易边界（毛 +9.3% → ETF 口径 +3.4% → 成分篮子 −2.1%），据此将策略定位为行业强弱观察工具，其行业映射被个股行业中性化直接复用。
-  - **前瞻验证与归因闭环（前瞻 IC +0.197 / 残差 1e-15）：** 每日预测首写冻结、拒绝回填的不可变快照，31 个到期 20 日批次前瞻 RankIC **+0.197 / ICIR 1.10 / 87% 为正**；Brinson–Fachler + Carino 归因对账残差 **1e-15 级**、无“其他贡献”兜底栏，48 项自动化验收守护口径不变式。
+  - **前瞻验证与归因闭环（前瞻 IC +0.197 / 残差 1e-15）：** 每日预测首写冻结、拒绝回填的不可变快照，31 个到期 20 日批次前瞻 RankIC **+0.197 / ICIR 1.10 / 87% 为正**；其中大盘臂实盘已到期 30 个批次全部为看跌避险判断、**方向准确率 96.7%**（滚动模拟 / 实盘口径，区别于项目一的回测方向命中率），对应固定资金账本在基准 −12.2% 的下跌段实现 +8.8%（**超额 +21pp**）；Brinson–Fachler + Carino 归因对账残差 **1e-15 级**、无“其他贡献”兜底栏，48 项自动化验收守护口径不变式。
   - **数据底座与性能工程（42.5GB / 特征阶段 8.4×）：** 探针实测并披露数据三缺陷（幸存者偏差 100% / ST 非 PIT / 回填指数），确定 2010 起进训练；run 级 JSONL 账本全链路可追溯、输入指纹自动跳过无效重训；多进程按列分块 + mmap 使内存峰值 26GB→12GB，特征阶段 **39.6 → 4.7 分钟（8.4×）**、预测读取 6.1×、历史复盘 3.0×。
   - **研究方法论：** 调参统一“网格搜索 + 组内平均排序 + **成本敏感性（0/5/10/20bp）**”，一切结论按 10~20bp 打折；用 **K 值单调性 / TopK 曲线**验证排序稳健性（证伪“头部集中”、K=5 被 K=150 支配）；在**组合优化器**中施加行业 ±3% / 风格 ±0.3SD / 单票 ≤2% 约束，配合**排名衰减加权、逆波动率加权**对照；以**配对 CI、安慰剂检验、前后半段一致性**判定信号真伪（换手缓冲在个股被证伪、在板块成立，按数据分别定规则），并建立预测 rank→真实 rank 的**因子衰减预警**。
-- **项目效果：** 个股 Top50 行业中性组合 102 期扣费后 **年化净超额 +14.2% / IR 1.05 / MDD −18.0%**，样本外多空 +41.7% / Sharpe 2.32；风险开关臂在单一下跌段 +8.8% vs 基准 −12.2%（**超额 +21pp**，口径不同于项目一）；前瞻 31 批 RankIC +0.197、归因对账残差 1e-15 级；特征阶段耗时 **8.4×** 优化（39.6→4.7 分钟）。
+- **项目效果：** 个股 Top50 行业中性组合 102 期扣费后 **年化净超额 +14.2% / IR 1.05 / MDD −18.0%**，样本外多空 +41.7% / Sharpe 2.32；风险开关臂实盘 30 批避险判断方向准确率 96.7%，固定资金账本在单一下跌段 +8.8% vs 基准 −12.2%（**超额 +21pp**，口径不同于项目一）；前瞻 31 批 RankIC +0.197、归因对账残差 1e-15 级；特征阶段耗时 **8.4×** 优化（39.6→4.7 分钟）。
 
 ---
 
@@ -244,7 +212,7 @@ p { margin-bottom: 0.8em; }
     <p style="font-size: 20px;"><strong>2024 — 2025</strong></p>
 </div>
 
-在百融云创信贷云业务线，负责榕树与场景金融等核心渠道的机构智能路由，从 0 到 1 完成撞库、进件、提现全流程的算法设计与优化：进件路由人均放款提升 3%~30%、支撑榕树放款增量超 2 亿元；提现路由累计增量超 600 万元；并主导智能营销系统方案设计，探索大模型在文案生成与精准触达的应用。该阶段强化了对 **A/B 实验、多目标建模与因果归因** 的实务能力。
+在百融云创信贷云业务线，负责榕树与场景金融等核心渠道的机构智能路由，从 0 到 1 完成撞库、进件、提现全流程的算法设计与优化：进件路由单渠道人均放款普遍提升 3%~5%、最优渠道达 +30%，支撑榕树放款增量超 2 亿元；提现路由累计增量超 600 万元；并主导智能营销系统方案设计，探索大模型在文案生成与精准触达的应用。该阶段强化了对 **A/B 实验、多目标建模与因果归因** 的实务能力。
 
 ### 项目一：进件路由 —— 杰出贡献奖
 
@@ -253,7 +221,7 @@ p { margin-bottom: 0.8em; }
 - **职责描述：**
   - **渠道智能分发：** 主导 20 余个进件渠道的算法模型接入与机构分发策略迭代，通过智能路由机制优化渠道分发，提升人均放款金额，为业务规模化增长奠定基础。
   - **推荐系统搭建：** 全流程主导推荐系统从 0 到 1 构建，攻克样本构建、特征深度挖掘、多目标建模等核心技术，驱动人均放款提升超 20%、人均毛利提升超 40%。
-  - **流量精细运营：** 基于渠道特性差异化调优，在 10%~50% 流量配置区间内实现单渠道人均放款提升 3%~30%；通过精准分配，榕树业务放款增量超 2 亿元，场景金融业务增量超 1000 万元。
+  - **流量精细运营：** 基于渠道特性差异化调优，在 10%~50% 流量配置区间内实现单渠道人均放款普遍提升 3%~5%、最优渠道达 +30%；通过精准分配，榕树业务放款增量超 2 亿元，场景金融业务增量超 1000 万元。
   - **特征模型优化：** 负责 10+ 个多目标进件模型全链路优化（累计上线 100 余次），提升决策精准度；开发 PID 维度等核心特征，强化模型表达能力；开发新老客实验指标与分析代码，助力模型迭代。
 - **项目效果：** VIVO 渠道多目标模型 50% 流量实验相对提升**人均毛利 +61.42%、人均收入 +10.40%**（人均二次撞库 −7.40%）；钱小乐渠道**人均放款 +23.59%、人均收入 +31.88%**；VIVO 三期迭代中第三版人均毛利 **+40.34%**；多目标模型驱动人均放款超 20%、人均毛利超 40%，支撑榕树放款增量超 2 亿元、场景金融超 1000 万元。
 
@@ -485,23 +453,6 @@ p { margin-bottom: 0.8em; }
   - **特征与建模：** 整合多源用户数据形成宽表，计算 30 天购买金额、最近消费时间等扩展属性；用 XGBoost / LR 预测是否单身、有小孩、有车、有房等特性。
   - **精准营销：** 多维组合查询筛选目标人群并打标签（预流失、夜猫子、单身一族、美妆达人等），推送针对性的营销活动。
 - **项目效果：** 精准营销贡献销售额占比达 **30%**，预流失用户挽回率提升 **20%**。
-
-<!-- ## **专业技能**
-
-
-{% for cv in site.data.cv %}
-#### {{ cv.name }}
-<div class="btn-inline">
-{% for info in cv.keywords %}
-<button class="btn btn-outline" type="button">{{ info }}</button>
-{% endfor %}
-</div>
-{% endfor %} 
-
----
-[//]: # (&emsp;)
- -->
-
 
 ## **写在最后**
 
