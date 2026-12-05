@@ -46,8 +46,9 @@ layout: default
   .article-content strong { color: #000 !important; }
   .article-content a { color: #000 !important; text-decoration: none !important; }
 
-  /* 顶部个人装饰区（打字动画/badge/头像）在打印时隐藏：直接命中 align=center 容器 */
-  div[align="center"] { display: none !important; }
+  /* 顶部装饰区：打字动画图片在打印时宽度被截断成 "console.log(" Hell"，单独隐藏；
+     保留 Hi there 个人链接与博客/知乎/GitHub/博客园 badge */
+  img[src*="readme-typing-svg.demolab.com"] { display: none !important; }
 
   /* 分隔线紧凑 */
   .article-content hr { margin: 0.6em 0 !important; border-color: #ccc !important; }
