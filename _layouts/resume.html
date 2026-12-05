@@ -4,11 +4,10 @@ layout: default
 
 <!-- 简历打印样式：仅打印时生效，隐藏博客框架元素，压缩排版为多页简历 -->
 <style media="print">
-  /* 只声明纸张大小，故意不写 margin：
-     一旦 @page 里出现 margin，Chrome/Edge 会认为页面布局由 CSS 接管，
-     打印面板的「页眉和页脚」复选框会被直接隐藏，日期/URL/页码就再也打不出来。
-     边距改用浏览器默认（约 10mm），既够窄，又能保住页眉页脚。 */
-  @page { size: A4; }
+  /* 刻意不写任何 @page 规则（包括 size 和 margin）：
+     Chrome/Edge 一旦检测到 @page 就会把「边距」标记为自定义，
+     而「页眉和页脚」复选框只在「边距 = 默认」时才出现，写了就消失。
+     纸张大小改由打印对话框手动选 A4（默认通常已是 A4）。 */
 
   /* 隐藏博客顶部 banner、导航、二维码 */
   .collection-head, .collection-title, .collection-info,
