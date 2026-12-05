@@ -1,5 +1,6 @@
 ---
-layout: resume
+
+## layout: resume
 title: 个人简介
 description: 个人简介
 keywords: Resume, 量化投研, 量化研究员, 量化算法工程师, LightGBM, 缠论, 推荐算法, 大模型微调
@@ -13,154 +14,133 @@ flow: false
 mathjax: false
 mindmap: false
 mindmap2: false
----
 
 
-<div align="center">
 
-:woman_technologist: <strong>Hi 👋 there, I'm</strong> <strong><a href="https://huzixia.github.io/">huzixia</a></strong> <img height="30" src="../images/work.gif" />
+:woman_technologist: **Hi 👋 there, I'm** **[huzixia](https://huzixia.github.io/)** ![](../images/work.gif)
 
-<div>&nbsp;</div>
+ 
 
-  <!-- dynamic typing effect 动态打字效果 -->
-  <div>
-    <a href="https://huzixia.github.io/">
-      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);胡同学祝您心想事成!&center=true&size=27" />
-    </a>
-  </div>
-  <!-- profile logo 个人资料徽标 -->
-  <div>
-    <a href="https://huzixia.github.io/"><img src="https://img.shields.io/badge/Website-博客-orange" /></a>&emsp;
-    <a href="https://www.zhihu.com/people/hu-zi-xia-91"><img src="https://img.shields.io/badge/ZhiHu-知乎-blue" /></a>&emsp;
-    <a href="https://github.com/HuZixia"><img src="https://img.shields.io/badge/GitHub-code-white" /></a>&emsp;
-    <a href="https://www.cnblogs.com/huzixia"><img src="https://img.shields.io/badge/CnBlog-博客园-yellow" /></a>&emsp;
 
-  </div>
 
-</div>
+![](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);胡同学祝您心想事成!&center=true&size=27)
+
+![](https://img.shields.io/badge/Website-博客-orange)  ![](https://img.shields.io/badge/ZhiHu-知乎-blue)  ![](https://img.shields.io/badge/GitHub-code-white)  ![](https://img.shields.io/badge/CnBlog-博客园-yellow) 
+
+
+
+
 
 ## **求职意向**
 
-<div style="display: flex; justify-content: space-between;">
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>量化研究员 / 量化算法工程师</p>
-  </div>
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>坐标：</strong>北京</p>
-  </div>
-</div>
+**岗位：**量化研究员 / 量化算法工程师
 
+**坐标：**北京
 
 ## **基本信息**
 
-<div style="display: flex; justify-content: space-between;">
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>姓名：</strong>胡紫霞</p>
-    <p><strong>电话 / 微信：</strong>17600431688</p>
-    <p><strong>邮箱：</strong>zixiahu2024@gmail.com</p>
-    <p><strong>英语：</strong>GRE, CET-6</p>
-  </div>
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>教育：</strong>中国农业大学 985 硕士</p>
-    <p><strong>工龄：</strong>10 年算法研发</p>
-    <p><strong>方向：</strong>量化投研 / 推荐算法</p>
-    <p><strong>Code：</strong>MetaGPT 代码贡献者</p>
-  </div>
-</div>
+**姓名：**胡紫霞
+
+**电话 / 微信：**17600431688
+
+**邮箱：**zixiahu2024@gmail.com
+
+**英语：**GRE, CET-6
+
+**教育：**中国农业大学 985 硕士
+
+**工龄：**10 年算法研发
+
+**方向：**量化投研 / 推荐算法
+
+**Code：**MetaGPT 代码贡献者
 
 ## **核心成果概览**
 
-<div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化投研（2025—至今，主攻方向）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 1.05 / MDD −18.0% / 102 期）；大盘择时（全区间净值口径）超额 +46.4pp（沪深300 −32.4% 时策略 +14.0%）；风险开关实盘 30 批避险判断方向准确率 96.7%、下跌段账本超额 +21pp；ETF 波动率目标策略 2014—2026 年化 7.42% / Sharpe 0.83。全部收益标注回测 / 样本外 / 实盘口径与证据等级，不将回测等同于实盘能力。</p>
-  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +23%~24%、人均毛利 +38%~61%。</p>
-  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，为量化研究提供扎实的工程与统计基础。</p>
-</div>
+**量化投研（2025—至今）：**个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 1.05 / MDD −18.0% / 102 期）；大盘择时（全区间净值口径）超额 +46.4pp（沪深300 −32.4% 时策略 +14.0%）；风险开关实盘 30 批避险判断方向准确率 96.7%、下跌段账本超额 +21pp；ETF 波动率目标策略 2014—2026 年化 7.42% / Sharpe 0.83。全部收益标注回测 / 样本外 / 实盘口径等级。
+
+**金融智能路由（2024—2025）：**进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +23%~24%、人均毛利 +38%~61%。
+
+**推荐与增长（2016—2023）：**店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，为量化研究提供扎实的工程与统计基础。
 
 ## **专业证书**
 
-<div style="display: flex; justify-content: space-between;">
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>工信部（高级）：</strong>人工智能—大模型与 AIGC</p>
-    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
-  </div>
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
-    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
-  </div>
-</div>
+**工信部（高级）：**人工智能—大模型与 AIGC
+
+**大数据：**工信部大数据分析师（高级）
+
+**Agent：**AI Agent Developer 证书
+
+**Microsoft：**AI Applied Skills 证书
 
 ## **荣誉奖项**
 
-<div style="display: flex; justify-content: space-between;">
-  <div style="line-height: 1.2; margin: 0;">
-    <p><strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）</p>
-    <p><strong>开源社区：</strong>动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）</p>
-    <p><strong>企业荣誉：</strong>多次荣获企业年度 A 级绩效奖；百融云创杰出贡献奖、季度之星</p>
-    <p><strong>学校荣誉：</strong>多次 荣获国家奖学金、国家励志奖学金等</p>
-  </div>
-</div>
+**AI创客松：**Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）
+
+**开源社区：**动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）
+
+**企业荣誉：**多次荣获企业年度 A 级绩效奖；百融云创杰出贡献奖、季度之星
+
+**学校荣誉：**多次 荣获国家奖学金、国家励志奖学金等
 
 ## **教育信息**
 
-<div style="display: flex; justify-content: space-between;">
-    <p><strong>中国农业大学</strong> · 985 · 硕士 · 预防兽医学</p>
-    <p><strong>2014 — 2016</strong></p>
-</div>
+**中国农业大学** · 985 · 硕士 · 预防兽医学
 
-<div style="display: flex; justify-content: space-between;">
-    <p><strong>安徽农业大学</strong> · 学士 · 动物医学（本科期间修读财务管理双学位）</p>
-    <p><strong>2010 — 2014</strong></p>
-</div>
+**2014 — 2016**
+
+**安徽农业大学** · 学士 · 动物医学（本科期间修读财务管理双学位）
+
+**2010 — 2014**
 
 ---
 
 ## **核心能力**
 
-<div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，成体系运用时间衰减加权、因子 decay / 分状态检验、K 值单调性、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”为准则；建立样本外验证、不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
-  <p><strong>从 0 到 1 的系统落地：</strong>主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成量化看板、多模型研究、CASE-AI 量化系统与模拟交易平台四个系统。</p>
-  <p><strong>业务指标转化：</strong>擅长把算法效果翻译成可验收的收益 —— 个股组合样本外净超额 +14.2%、大盘择时（全区间净值）超额 +46.4pp、风险开关实盘下跌段超额 +21pp；进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%。</p>
-  <p><strong>实验治理与工程化：</strong>设计指标体系与显著性检验（HAC / t 检验），以 P0 问题清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合；具备大模型微调、RAG 与 Agent 协作的工程落地能力。</p>
-  <p><strong>全栈量化技术广度：</strong>系统覆盖从数据获取与清洗、Backtrader 回测引擎、Talib 技术指标，到海龟 / 缠论 / 网格 / 多因子策略、XGBoost / LightGBM 因子挖掘、MASTER 等论文复现、DQN 强化学习择时与 TWAP 智能拆单、QuantStats 绩效归因、RAG 投研与智能研报、LangGraph 多 Agent 投研协作的完整链路，具备从策略研究到实盘接口的独立落地能力。</p>
-</div>
+**量化研究全链路：**独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，成体系运用时间衰减加权、因子 decay / 分状态检验、K 值单调性、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”为准则；建立样本外验证、不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。
+
+**从 0 到 1 的系统落地：**主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成量化看板、多模型研究、AI 量化系统与模拟交易平台四个系统。
+
+**业务指标转化：**擅长把算法效果翻译成可验收的收益 —— 个股组合样本外净超额 +14.2%、大盘择时（全区间净值）超额 +46.4pp、风险开关实盘下跌段超额 +21pp；进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%。
+
+**实验治理与工程化：**设计指标体系与显著性检验（HAC / t 检验），以 P0 问题清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合；具备大模型微调、RAG 与 Agent 协作的工程落地能力。
+
+**全栈量化技术广度：**系统覆盖从数据获取与清洗、Backtrader 回测引擎、Talib 技术指标，到海龟 / 缠论 / 网格 / 多因子策略、XGBoost / LightGBM 因子挖掘、MASTER 等论文复现、DQN 强化学习择时与 TWAP 智能拆单、QuantStats 绩效归因、RAG 投研与智能研报、LangGraph 多 Agent 投研协作的完整链路，具备从策略研究到实盘接口的独立落地能力。
 
 ## **专业技能**
 
+**量化研究（核心）：**精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警；回测引擎、技术指标、论文复现、强化学习择时与绩效分析。
 
-<div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化研究（核心）：</strong>精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警；回测引擎、技术指标、论文复现、强化学习择时与绩效分析的工具链见上「全栈量化技术广度」。</p>
-  <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。</p>
-  <p><strong>机器学习与推荐（延展）：</strong>覆盖召回 / 排序 / 重排全链路，熟悉 ALS、Item2Vec、Swing、XGBoost、DeepFM、MMoE / PLE、Focal Loss、进化策略与 DDPG；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
-  <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）；RAG（LangChain / Chromadb）、Function Calling、LangGraph Agent 协作与多模态生成（Diffusion / TTS / DALL-E）。</p>
-</div>
+**编程与数据工程：**熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。
+
+**机器学习与推荐：**覆盖召回 / 排序 / 重排全链路，熟悉 ALS、Item2Vec、Swing、XGBoost、DeepFM、MMoE / PLE、Focal Loss、进化策略与 DDPG；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。
+
+**大模型与 Agent：**LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）；RAG（LangChain / Chromadb）、Function Calling、LangGraph Agent 协作与多模态生成（Diffusion / TTS / DALL-E）。
 
 ---
 
 ## **工作经历**
 
-<style>
-p { margin-bottom: 0.8em; }
-</style>
 
-<div style="display: flex; justify-content: space-between;">
-    <p style="font-size: 20px;"><strong>资深算法工程师 — 北京自由域智能科技有限公司</strong></p> 
-    <p style="font-size: 20px;"><strong>2025 — 至今</strong></p>
-</div>
 
-负责 A 股量化投研的核心算法研发与系统落地，独立完成量化看板、多模型研究系统、CASE-AI 量化系统、模拟交易平台四个项目，打通“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”全链路。**工具栈上**以 QMT 行情 + 自建 Parquet 分层仓库为数据底座（2,200 万行日线），回测 / 因子框架与模拟撮合均为自研（Walk-Forward、PIT 快照、逐 bar 回放），具备从数据工程到策略验证的独立交付能力。**研究方法上**成体系地运用时间衰减加权、因子 decay 与分行情状态检验、K 值单调性 / TopK 曲线、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”而非“调参寻优”为准则。
+**资深算法工程师 — 北京自由域智能科技有限公司**
+
+**2025 — 至今**
+
+负责 A 股量化投研的核心算法研发与系统落地，独立完成量化看板、多模型研究系统、CASE-AI 量化系统、量化交易平台四个项目，打通“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”全链路。**工具栈上**以 QMT 行情 + 自建 Mysql / Parquet 分层仓库为数据底座（2,200 万行日线），回测 / 因子框架与模拟撮合均为自研（Walk-Forward、PIT 快照、逐 bar 回放），具备从数据工程到策略验证的独立交付能力。**研究方法上**成体系地运用时间衰减加权、因子 decay 与分行情状态检验、K 值单调性 / TopK 曲线、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”而非“调参寻优”为准则。
 
 ### 项目一：量化看板
 
 - **项目技术：** Python（Polars / Pandas / Flask / LightGBM） + Parquet 分层缓存 + Rank-IC/ICIR 多因子框架 + 三重障碍标签 + Walk-Forward 回测 + 缠论/波浪因果结构算法 + Brinson–Fachler/Carino 归因 + 声明式 DAG / 新鲜度契约 / fail-closed 质量门禁 + 原生 JS + Tailwind + ECharts
 - **项目简介：** 独立设计开发的 A 股量化研究与每日决策看板（后端 45,000+ 行 / 前端 15,000+ 行 / 43 个测试文件）。收盘后一条命令自动完成“数据体检 → 15 任务全链刷新 → 模型重训与评分 → 页面预建 → 质量门禁”，提供大盘择时、板块轮动、板块信号扫描、热点预测、全市场选股、个股五维评分与作战计划、持仓诊断、业绩归因、ETF 轮动九大视图，全部结论样本外可溯、显著性如实标注。
 - **职责描述：**
-  - **大盘择时（全区间超额 +46.4pp，净值口径）：** 基于三重障碍标签 + LightGBM + walk-forward 设计择时与连续仓位迟滞机制；2021-04→2026-11 策略净值 **+14.0% vs 沪深300 −32.4%**（MDD −16.4%）；超额来源归因显示 70%+ 来自“深熊减仓 + 门控期黄金替代”的防守结构，据此把模型定位为风控择时而非方向预测，并迭代仓位动力学。该数字为**全区间净值差**，与项目二的下跌市账本口径不同（两套独立模型）。
-  - **板块多因子与信号体系（轮动 IC +41% / 反转标签胜率 82%）：** 扩维面板特征（相关性加权同伴动量、beta 剥离残差动量、动量排名变化）使样本外均值 IC **0.0204 → 0.0288（+41%）**、ICIR 0.099 → 0.132，换手缓冲带把每期换手 **59% → 42%**；设计“反转 + 资金确认”双因子潜力/风险标签（潜力 20 日超额 **+4.4pp、胜率 82%**），主因子 IC +0.211、五分档单调，每日自动回测验证并被选股/持仓/预测留存三处复用。
+  - **大盘择时（全区间超额 +46.4pp，净值口径）：** 基于三重障碍标签 + LightGBM + walk-forward 设计择时与连续仓位迟滞机制；2021-04→2026-11 策略净值 **+14.0% vs 沪深300 −32.4%**（MDD −16.4%）；超额来源归因显示 70%+ 来自“深熊减仓 + 门控期黄金替代”的防守结构，据此把模型定位为风控择时而非方向预测，并迭代仓位动力学。
+  - **板块多因子与信号体系（轮动 IC +41% / 反转标签胜率 82%）：** 扩维面板特征（相关性加权同伴动量、beta 剥离残差动量、动量排名变化）使样本外均值 IC **0.0204 → 0.0288（+41%）**、ICIR 0.099 → 0.132；设计“反转 + 资金确认”双因子潜力/风险标签（潜力 20 日超额 **+4.4pp、胜率 82%**），主因子 IC +0.211、五分档单调，每日自动回测验证并被选股/持仓/预测留存三处复用。
   - **热点预测与验证闭环（10 日截面 IC 聚类 t=6.1）：** 构建资金流多因子评分与 ICIR 加权领先榜（长动量反转由数据自动识别）；124 个交易日滚动实测全截面 IC 随持有期增强至 **+0.12（聚类 t=6.1）**，评分五等分超额差单调放大至 **+1.66pp**，Top3 日均超额 +1.11pp；板块标签 80 天滚动 10 日方向命中 **96.7%**。
   - **全市场选股与个股评分（7/7 预设超额为正）：** 每日 ~5200 只评分快照冻结留档、forward returns 自动补算；普跌样本期（全市场 20 日 −7.67%）**7/7 预设 5 日超额为正（+0.18~+4.96pp）**，池内 execution 维度 IC **0.15（t=2.01）**；五维评分权重由 Rank-IC→ICIR 回测动态生成（未过显著性门槛自动回退静态权重），叠加点对点无前视信号胜率（8218 只 / 11.97 万确认事件，1 买 20 日胜率 **63.7%**）与“中枢 × 波浪 × 评分”作战计划。
-  - **缠论引擎自研与工程质量（43 分钟 → 5~8 分钟 / 首开 0.14s）：** 自研因果缠论引擎替代商用 DLL，每个结构带确认时间戳、严格无前视回放，经影子对照观察期（前视率 0.5%、重绘率 4.6%）验证后切换，全市场批量 43 分钟 → 5~8 分钟；声明式 DAG 使刷新关键路径 −50%，页面首开 ~100s → 0.14s；自建前视闸门否决旧口径“98% 胜率”假象，主动修正特征筛选前视（AUC 0.630 → 0.578）与 ETF 门控 1 日前视（年化 9.91% → 5.56%）。
+  - **缠论引擎自研与工程质量（43 分钟 → 5~8 分钟 / 首开 0.14s）：** 自研因果缠论引擎，每个结构带确认时间戳、严格无前视回放，经影子对照观察期（前视率 0.5%、重绘率 4.6%）验证后启用，全市场批量 43 分钟 → 5~8 分钟；声明式 DAG 使刷新关键路径 −50%，页面首开 ~100s → 0.14s；自建前视闸门否决旧口径“98% 胜率”假象，主动修正特征筛选前视（AUC 0.630 → 0.578）与 ETF 门控 1 日前视（年化 9.91% → 5.56%）。
   - **研究方法论：** 用**时间衰减加权**（样本权重 w = exp(−ln2·Δt / 半衰期)，约 1.5 年）抑制旧样本失真；做 3/5/10/20 日 **decay 窗口与牛/熊/震荡分状态检验**，避免“平均好看、某状态巨亏”；以**换手缓冲带**（跌出前 40% 才调出）与等权→风险预算加权的对照实验决定组合规则，并用全历史 IC 时序图监控因子衰减。
-- **项目效果：** 大盘择时 2021-04→2026-11 **+14.0% vs 沪深300 −32.4%（超额 +46.4pp）**；板块轮动样本外 IC 0.0204→0.0288（**+41%**）、换手 59%→42%；ETF 波动率目标策略 2014—2026 **年化 7.42% / Sharpe 0.83**。自研缠论引擎使全市场计算 43 分钟→5~8 分钟、页面首开 ~100s→0.14s。
+- **项目效果：** 大盘择时 2021-04→2026-11 **+14.0% vs 沪深300 −32.4%（超额 +46.4pp）**；板块轮动样本外 IC 0.0204→0.0288（**+41%**）；ETF 波动率目标策略 2014—2026 **年化 7.42% / Sharpe 0.83**。自研缠论引擎使全市场计算 43 分钟→5~8 分钟、页面首开 ~100s→0.14s。
 
 ---
 
@@ -209,10 +189,9 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-<div style="display: flex; justify-content: space-between;">
-    <p style="font-size: 20px;"><strong>资深算法工程师 — 百融云创科技股份有限公司 — 杰出贡献奖</strong></p> 
-    <p style="font-size: 20px;"><strong>2024 — 2025</strong></p>
-</div>
+**资深算法工程师 — 百融云创科技股份有限公司 — 杰出贡献奖**
+
+**2024 — 2025**
 
 在百融云创信贷云业务线，负责榕树与场景金融等核心渠道的机构智能路由，从 0 到 1 完成撞库、进件、提现全流程的算法设计与优化：进件路由单渠道人均放款普遍提升 3%~5%、最优渠道达 +30%，支撑榕树放款增量超 2 亿元；提现路由累计增量超 600 万元；并主导智能营销系统方案设计，探索大模型在文案生成与精准触达的应用。该阶段强化了对 **A/B 实验、多目标建模与因果归因** 的实务能力。
 
@@ -266,10 +245,9 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-<div style="display: flex; justify-content: space-between;">
-    <p style="font-size: 20px;"><strong>高级算法工程师 — 北京海纳金川科技有限公司</strong></p>
-    <p style="font-size: 20px;"><strong>2023 — 2024</strong></p>
-</div>
+**高级算法工程师 — 北京海纳金川科技有限公司**
+
+**2023 — 2024**
 
 在科技平台工作期间，负责将大模型应用到实际项目，涵盖大模型微调、智能客服、视频生成与专家系统等方向，聚焦智能化水平、内容生成能力与用户体验的提升。
 
@@ -296,26 +274,10 @@ p { margin-bottom: 0.8em; }
   - **表格处理：** 处理PDF文档中的表格信息，通过OCR技术提取表格信息，或利用GPT-4V生成表格描述，然后向量化用于检索。或采用GPT-4V API做表格问答等。
 - **项目效果：** 构建“关键词检索 + 向量检索 + 排序重排”三级召回的 RAG 问答链路，结合 Function Calling 的 Slot 级参数抽取，将客服从自由文本回复升级为可执行的结构化服务；PDF 表格经 OCR / GPT-4V 描述双通道向量化，打通表格问答能力；以固定评测集的检索命中率、回答准确率与响应时长建立可复现评估闭环，并设计模型不可用时的规则降级保障服务可用性。
 
-[//]: # (向量检索模型)
-[//]: # (封装 OpenAI 的 Embedding 模型接口 text-embedding-ada-002)
+[//](#): # (model = CrossEncoder('cross-encoder/ms-marco-MiniLM-L-6-v2', max_length=512) # 英文，模型较小)
+[//](#): # (model = CrossEncoder('BAAI/bge-reranker-large', max_length=512) # 多语言，国产，模型较大)
 
-[//]: # (排序模型，信息检索重排序模型)
-[//]: # (from sentence_transformers import CrossEncoder)
-[//]: # (model = CrossEncoder&#40;'cross-encoder/ms-marco-MiniLM-L-6-v2', max_length=512&#41; # 英文，模型较小)
-[//]: # (model = CrossEncoder&#40;'BAAI/bge-reranker-large', max_length=512&#41; # 多语言，国产，模型较大)
-
-[//]: # (PDF文档中的表格如何处理：)
-[//]: # (1. 表格结构，CSV，Embedding)
-[//]: # (2. OCR，文字，Embedding)
-[//]: # (3. GPT-4V，描述，Embedding)
-[//]: # (4. 表格标题，Embedding)
-[//]: # (5. 多模态模型，CLIP/BLIP)
-
-[//]: # (OCR模型，微软开发的一个基于 Transformer 的模型，用于表格检测任务。该模型的主要作用是从图像中检测和识别表格结构。)
-[//]: # (from transformers import AutoModelForObjectDetection)
-[//]: # (# 加载 TableTransformer 模型)
-[//]: # (model = AutoModelForObjectDetection.from_pretrained&#40;"microsoft/table-transformer-detection"&#41;)
-
+[//](#): # (model = AutoModelForObjectDetection.from_pretrained("microsoft/table-transformer-detection"))
 
 ---
 
@@ -332,12 +294,12 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-<div style="display: flex; justify-content: space-between;">
-    <p style="font-size: 20px;"><strong>高级算法工程师 — 北京华品博睿网络技术有限公司 — 优秀员工奖</strong></p> 
-    <p style="font-size: 20px;"><strong>2018 — 2023</strong></p>
-</div>
+**高级算法工程师 — 北京华品博睿网络技术有限公司 — 优秀员工奖**
+
+**2018 — 2023**
 
 在招聘平台任职期间，负责店长直聘、BOSS直聘、蓝领交付三大核心业务线的推荐系统建设与优化工作，涵盖召回、粗排、精排、重排等完整链路，推动用户招聘求职体验与商业指标的持续增长。通过设计模型架构、构建样本体系、开发特征工程、挖掘数据价值，最终落地精细化增长策略，实现核心业务指标的规模化提升。
+
 - 在店长直聘业务中，B 端 DAU 从 10 万提升至 40 万，C 端 DAU 从 20 万提升至 80 万，B/C 两端转化率分别提升超 100% 和 150%；
 - 在 BOSS 直聘蓝领业务中，B 端 DAU 从 80 万增长至 100 万，C 端 DAU 从 150 万提升至 200 万，B/C 两端转化率提升分别超过 30% 和 50%；
 - 在蓝领交付场景中，日均 20 万条线索分配通过模型与策略优化，显著提升入职转化率，增幅达 100% 以上。
@@ -357,8 +319,7 @@ p { margin-bottom: 0.8em; }
     - **强化学习：** 构建四元组（状态S_t、动作A_t、收益Reward_t、状态S_t+1），训练DDPG的Critic和Actor网络，在交互过程中通过学习策略达到回报最大化，是探索和利用的过程。
     - **进化策略：** 两代(1+1)-ES、每代(1+1)-ES、(1+1)-ES+CEM等多种形式的进化策略，直接优化线上转化率目标。
   - **融合评估：** 重排算法的AB实验和效果评估，通过离线指标和线上指标，从匹配性、活跃性、多样性等方面，评估推荐结果的准确性和个性化程度，提高用户满意度。
-- **项目效果：** 多目标融合在线调参实验中 item 平均被曝光次数降低 1.97%、同三级类曝光占比提升 2.47%（匹配性提升）；PLE + DeepFM pointwise 级联模型使同三级类曝光占比 **+9.94%**，pairwise 级联使曝光占比 **+15.77%**、item 平均曝光次数 **−3.21%**，线上多样性与匹配性同步改善；pointwise / pairwise 级联方案分别于 1 月 7 日 / 1 月 9 日上线。
-
+- **项目效果：** 多目标融合在线调参实验中 item 平均被曝光次数降低 1.97%、同三级类曝光占比提升 2.47%（匹配性提升）；PLE + DeepFM pointwise 级联模型使同三级类曝光占比 **+9.94%**，pairwise 级联使曝光占比 **+15.77%**、item 平均曝光次数 **−3.21%**，线上多样性与匹配性同步改善；pointwise / pairwise 级联方案均已上线。
 
 ---
 
@@ -374,7 +335,6 @@ p { margin-bottom: 0.8em; }
   - **ID特征：** 构建和优化userID和itemID的动态嵌入特征，提升模型的表达能力。利用TFRA的ID Dynamic Embedding技术，捕捉用户和物品的个性化特征，提高排序模型的表现。
   - **模型评估：** 使用AUC、GAUC（个性化排序，消除请求偏差）、MAP（位置顺序敏感）、TOPN（位置顺序敏感）等指标，评估排序模型的效果，拟合线上的实际效果，便于模型调整优化。
 - **项目效果：** 以请求级 GAUC + 位置敏感 MAP / TOPN 拟合线上，蓝领 F1 排序一期 XGBoost 线上人均查看 **+10.31%**、达成 **+8.38%**（拒绝 / 达成 −11.09%）；经拒绝负样本、实时经纬度距离特征与 DeepFM（类别特征 embedding + 连续特征离散化）多轮迭代，达成稳定在 +6%~7% 且拒绝 / 达成收敛至 −1.68%；叠加模型日更后线上漏斗再提升约 2%。
-
 
 ---
 
@@ -405,12 +365,6 @@ p { margin-bottom: 0.8em; }
   - **特征选择：** 根据特征分析选择特征，具体方式有：XGB特征重要性、皮尔逊相关系数、特征排列重要性（去掉某个特征）、LR特征重要性（添加某个特征）、SHAP等。通过特征选择，去除冗余特征，提高模型的泛化能力，减少过拟合风险。
 - **项目效果：** 累计挖掘特征 1500+（店长直聘二期 643 个）、C 端线上模型使用 227 个；分阶段优化特征集（295 → 190 → 216）与样本权重（list:det:add:chat:succ = 1:1:3:9:27:81），各阶段线上达成 +6%~7%；建立小时级特征监控（零值率 / 默认值率 / 异常值率）与线上线下分数一致性校验，多次发现并修复覆盖度与口径不一致问题。
 
-[//]: # (- 特征选择：)
-[//]: # (  - XGB特征重要性：特征重要性值越大，特征越重要)
-[//]: # (  - 皮尔逊相关系数：正值正相关，负值负相关；绝对值越大，相关性越大，跟模型无关)
-[//]: # (  - 特征排列重要性：去掉某个特征，评估模型auc衰减得越多，特征越重要，跟模型有关)
-[//]: # (  - LR特征重要性：添加某个特征，评估模型auc，auc涨得越多，特征越重要，跟模型有关)
-
 ---
 
 ### 项目五：蓝领交付
@@ -429,10 +383,9 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-<div style="display: flex; justify-content: space-between;">
-    <p style="font-size: 20px;"><strong>算法工程师 — 必要科技有限公司</strong></p> 
-    <p style="font-size: 20px;"><strong>2016 — 2018</strong></p>
-</div>
+**算法工程师 — 必要科技有限公司**
+
+**2016 — 2018**
 
 担任电商平台算法工程师，负责用户画像、数据分析及推荐系统的设计和优化工作。通过精准用户画像和深入数据分析，优化推荐算法和个性化策略，提高推荐系统的准确度和效率。根据用户标签进行精准营销，提升购买率，减少流失率。通过持续的模型优化和策略调整，提升业务目标和用户体验。
 
