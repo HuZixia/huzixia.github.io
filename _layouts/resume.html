@@ -4,6 +4,8 @@ layout: default
 
 <!-- 简历打印样式：仅打印时生效，隐藏博客框架元素，压缩排版为多页简历 -->
 <style media="print">
+  /* A4 + 窄边距。上下留 12mm 是为了给浏览器打印页眉页脚留位置
+     （Chrome/Edge 需要 ≥10mm，低于此值会自动隐藏页眉页脚，URL 与页码就没了） */
   @page { size: A4; margin: 12mm 13mm; }
 
   /* 隐藏博客顶部 banner、导航、二维码 */
@@ -44,7 +46,14 @@ layout: default
   .article-content p, .article-content ul, .article-content ol { margin: 0.25em 0 !important; }
   .article-content li { margin: 0.1em 0 !important; }
   .article-content strong { color: #000 !important; }
+  /* 链接：保留可点击性（PDF 会生成 /Link 注释），文字链接加细下划线让招聘方看得出能点；
+     图片徽章（Website/ZhiHu/GitHub/CnBlog）不加，避免下划线压在图片上 */
   .article-content a { color: #000 !important; text-decoration: none !important; }
+  .article-content a:not(:has(img)) {
+    text-decoration: underline !important;
+    text-decoration-thickness: 0.5pt !important;
+    text-underline-offset: 1.5px !important;
+  }
 
   /* 顶部装饰区：打字动画图片在打印时宽度被截断成 "console.log(" Hell"，单独隐藏；
      保留 Hi there 个人链接与博客/知乎/GitHub/博客园 badge */
