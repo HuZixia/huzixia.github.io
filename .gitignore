@@ -10,3 +10,6 @@ Gemfile.lock
 .\$*.png.bkp
 .\$*.png.dtmp
 .workbuddy-ai/
+
+# 简历历史备份（不参与 Jekyll 构建，也不入 git）
+pages/_bak/
