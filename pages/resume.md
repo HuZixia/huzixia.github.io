@@ -17,7 +17,7 @@ mindmap: false
 mindmap2: false
 ---
 
-:woman_technologist: **Hi 👋 there, I'm** **[huzixia](https://huzixia.github.io/)** ![](../images/work.gif)
+:woman_technologist: **Hi 👋 there, I'm** **[huzixia](https://huzixia.github.io/)** <img height="30" src="../images/work.gif" alt="" />
 
 [![](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);胡同学祝您心想事成!&center=true&size=27)](https://huzixia.github.io/)
 

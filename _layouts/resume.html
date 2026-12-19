@@ -98,6 +98,26 @@ layout: default
   /* 打印时移除背景色、阴影，节省墨水并避免栅格化异常 */
   * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
   body, .article-content, .markdown-body { background: #fff !important; box-shadow: none !important; }
+  /* 行内代码在纸上不要灰底块 */
+  .article-content code, .article-content tt { background: transparent !important; border: 0 !important; padding: 0 !important; }
+</style>
+
+<!-- 行内代码样式：主题默认给 code 加了 #f8f8f8 浅灰底 + #ddd 边框，和本站浅绿底色不协调；
+     改成跟随底色的半透明叠色、去掉边框；代码块（pre code）保持透明 -->
+<style>
+  .article-content code,
+  .article-content tt {
+    background: rgba(0, 0, 0, .06);
+    border: 0;
+    border-radius: 3px;
+    color: inherit;
+    padding: 1px 4px;
+  }
+  .article-content pre code,
+  .article-content pre tt {
+    background: transparent;
+    padding: 0;
+  }
 </style>
 
 <!--<script>-->
