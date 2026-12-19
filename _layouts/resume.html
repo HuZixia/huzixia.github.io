@@ -96,6 +96,7 @@ layout: default
   .article-content li { page-break-inside: avoid; break-inside: avoid; }
   /* 项目标题块（标题 + 技术 + 简介）不要与「职责描述」分家：
      职责描述是项目列表第 3 条 li，禁止在它之前分页 */
+  .article-content h3 + ul > li:nth-child(2),
   .article-content h3 + ul > li:nth-child(3) {
     page-break-before: avoid; break-before: avoid;
   }
