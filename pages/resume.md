@@ -76,42 +76,6 @@ mindmap2: false
   <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万、转化率 +30% / +50%；电商推荐 CTR +35%、购买转化 +25%。</p>
 </div>
 
-## **专业证书**
-
-<div style="display: flex; justify-content: space-between;">
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>工信部（高级）：</strong>人工智能—大模型与 AIGC</p>
-    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
-  </div>
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
-    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
-  </div>
-</div>
-
-## **荣誉奖项**
-
-<div style="display: flex; justify-content: space-between;">
-  <div style="line-height: 1.2; margin: 0;">
-    <p><strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）</p>
-    <p><strong>开源社区：</strong>动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）</p>
-    <p><strong>企业荣誉：</strong>多次荣获企业年度 A 级绩效奖、杰出贡献奖、季度之星</p>
-    <p><strong>学校荣誉：</strong>多次荣获国家奖学金、国家励志奖学金等</p>
-  </div>
-</div>
-
-## **教育信息**
-
-<div style="display: flex; justify-content: space-between;">
-    <p><strong>中国农业大学</strong> · 985 · 硕士 · 预防兽医学</p>
-    <p><strong>2014 — 2016</strong></p>
-</div>
-
-<div style="display: flex; justify-content: space-between;">
-    <p><strong>安徽农业大学</strong> · 学士 · 动物医学（本科期间修读财务管理双学位）</p>
-    <p><strong>2010 — 2014</strong></p>
-</div>
-
 ---
 
 ## **核心能力**
@@ -399,6 +363,46 @@ p { margin-bottom: 0.8em; }
   - **特征与建模：** 整合多源用户数据形成宽表，计算 30 天购买金额、最近消费时间等扩展属性；用 XGBoost / LR 预测是否单身、有小孩、有车、有房等特性。
   - **精准营销：** 多维组合查询筛选目标人群并打标签（预流失、夜猫子、单身一族、美妆达人等），推送针对性的营销活动。
 - **项目效果：** 精准营销贡献销售额占比达 **30%**，预流失用户挽回率提升 **20%**。
+
+---
+
+## **专业证书**
+
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>工信部（高级）：</strong>人工智能—大模型与 AIGC</p>
+    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
+  </div>
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
+    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
+  </div>
+</div>
+
+## **荣誉奖项**
+
+<div style="display: flex; justify-content: space-between;">
+  <div style="line-height: 1.2; margin: 0;">
+    <p><strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）</p>
+    <p><strong>开源社区：</strong>动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）</p>
+    <p><strong>企业荣誉：</strong>多次荣获企业年度 A 级绩效奖、杰出贡献奖、季度之星</p>
+    <p><strong>学校荣誉：</strong>多次荣获国家奖学金、国家励志奖学金等</p>
+  </div>
+</div>
+
+## **教育信息**
+
+<div style="display: flex; justify-content: space-between;">
+    <p><strong>中国农业大学</strong> · 985 · 硕士 · 预防兽医学</p>
+    <p><strong>2014 — 2016</strong></p>
+</div>
+
+<div style="display: flex; justify-content: space-between;">
+    <p><strong>安徽农业大学</strong> · 学士 · 动物医学（本科期间修读财务管理双学位）</p>
+    <p><strong>2010 — 2014</strong></p>
+</div>
+
+---
 
 ## **写在最后**
 
