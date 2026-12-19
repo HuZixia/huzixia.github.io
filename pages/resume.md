@@ -1,6 +1,6 @@
 ---
 
-## layout: resume
+layout: resume
 
 title: 个人简介
 description: 个人简介
@@ -15,6 +15,7 @@ flow: false
 mathjax: false
 mindmap: false
 mindmap2: false
+---
 
 :woman_technologist: **Hi 👋 there, I'm** **[huzixia](https://huzixia.github.io/)** ![](../images/work.gif)
 
