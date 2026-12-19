@@ -71,9 +71,9 @@ mindmap2: false
 ## **核心成果**
 
 <div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化投研（2025—至今）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 0.92 / MDD −35.7% vs 基准 −37.0% / 102 个非重叠 20 日批次）；跨资产轮动（5 只 ETF 20 日动量取前 2，dev 选参 / val 一次性验证）val 年化超额 +14.6%（95%CI [4.58%, 25.60%] / MDD −13.5% / Sharpe 1.00 / 6/6 年为正）；中证1000 指数增强（2021—2026 逐年滚动样本外）对指数年化超额 +4.86pp、TE 2.36%（对自由流通加权基准 IR 1.06 / t=2.52），绝对回撤 −34.75% vs 指数 −43.34%；大盘择时（2021-04→2026-11 回测）净值 +14.0% vs 沪深300 −21.2%（超额 +35.2pp）；大盘纸面跟踪 20 日方向准确率 82.2%（单一下跌段）；个股前瞻 45 个到期 20 日批次 RankIC 0.162 / 91.1% 为正（独立观测有限）。</p>
-  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +24%、人均毛利 +51%。</p>
-  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，兼具大模型微调、RAG 与多 Agent 编排的工程落地能力，为量化研究提供扎实的工程与统计基础。</p>
+  <p><strong>量化投研（2025—至今）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 0.92 / 102 个非重叠 20 日批次）；跨资产轮动（5 只 ETF 20 日动量取前 2，dev 选参 / val 一次性验证）val 年化超额 +14.6%（95%CI 下界 >0 / MDD −13.5% / 6/6 年为正）；中证1000 指数增强（2021—2026 逐年滚动样本外）对指数年化超额 +4.86pp、TE 2.36%，绝对回撤 −34.75% vs 指数 −43.34%；大盘择时（2021-04→2026-11 回测）净值 +14.0% vs 沪深300 −21.2%（超额 +35.2pp）。</p>
+  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；A/B 实测 VIVO 渠道人均毛利 +61.4%、钱小乐渠道人均放款 +23.6%。</p>
+  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。</p>
 </div>
 
 ## **专业证书**
@@ -117,20 +117,19 @@ mindmap2: false
 ## **核心能力**
 
 <div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，以“证伪优先、口径透明”为准则：调参与选因子统一走样本外验证、成本敏感性与过拟合检测，结论按真实成本打折；建立不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
+  <p><strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，以“证伪优先、口径透明”为准则：调参与选因子统一走样本外验证、成本敏感性与过拟合检测，结论按真实成本打折；建立不可变发布快照（PIT）、前视偏差治理与显著性检验（HAC / t 检验）纪律，样本不足时主动冻结参数而非过拟合，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
   <p><strong>从 0 到 1 系统落地：</strong>主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成量化看板、多模型研究、AI 量化系统与模拟交易平台四个系统。</p>
-  <p><strong>业务核心指标转化：</strong>擅长把算法效果翻译成可验收的收益：先定口径与验收指标，再以 A/B 或样本外账本证明增量 —— 进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%；量化侧以超额、回撤与 IR 验收。</p>
-  <p><strong>实验治理与工程化：</strong>设计指标体系与显著性检验（HAC / t 检验），以问题优先级清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合。</p>
-  <p><strong>全栈量化技术广度：</strong>系统覆盖从数据获取与清洗、Backtrader 回测引擎、Talib 技术指标，到海龟 / 缠论 / 网格 / 多因子策略、XGBoost / LightGBM 因子挖掘、MASTER 等论文复现、DQN 强化学习择时与 TWAP 智能拆单、QuantStats 绩效归因的完整链路，具备从策略研究到实盘接口的独立落地能力。</p>
+  <p><strong>业务核心指标转化：</strong>擅长把算法效果翻译成可验收的收益：先定口径与验收指标，再以 A/B 或样本外账本证明增量 —— 推荐与路由侧以放款增量、转化率验收，量化侧以超额、回撤与 IR 验收，不把统计显著当成业务收益。</p>
+  <p><strong>策略与工程广度：</strong>覆盖从数据获取与清洗、自研回测 / 因子框架与逐 bar 回放撮合，到海龟 / 缠论 / 网格 / 多因子 / 机器学习择时等策略族，配合 XGBoost / LightGBM 因子挖掘、TWAP 拆单与绩效归因，具备从策略研究到实盘接口的独立落地能力。</p>
 </div>
 
 ## **专业技能**
 
 <div style="line-height: 1.2; margin: 0;">
-  <p><strong>量化研究（核心）：</strong>精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警。</p>
-  <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。</p>
-  <p><strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路，方法横跨机器学习、深度学习、强化学习与多目标优化 —— 召回（ALS / Item2Vec / Swing）、排序（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、强化学习（进化策略 / DDPG）；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
-  <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造、Slot 级 F1 / 文本 BLEU 双口径评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling、LangGraph Agent 编排与多模态生成（Diffusion / TTS / DALL-E / GPT-4V）。</p>
+  <p><strong>量化研究（核心）：</strong>熟练 A 股量化全链路 —— 建模侧 LightGBM / 多因子横截面建模、时间衰减加权、因子 decay 与分行情状态检验、K 值单调性与 TopK 曲线；验证侧 Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；组合与归因侧行业 / 风格中性、风险预算、Brinson–Fachler / Carino 归因；熟悉 Rank-IC / ICIR 与因子衰减预警。</p>
+  <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化；QMT 行情 / 交易接口、逐 bar 回放撮合、事务化模拟账本与做T 配对。</p>
+  <p><strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路 —— 召回（ALS / Item2Vec / Swing）、排序（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、多目标优化；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
+  <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造、Slot 级 F1 / 文本 BLEU 双口径评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling 与 LangGraph Agent 编排。</p>
 </div>
 
 ---
