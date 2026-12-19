@@ -6,6 +6,7 @@ title: 个人简介
 description: 个人简介
 keywords: Resume, 量化投研, 量化研究员, 量化算法工程师, LightGBM, 缠论, 推荐算法, 大模型微调
 comments: true
+copyright: false
 menu: 简历
 permalink: /resume/
 visit-stat: hidden
@@ -94,6 +95,21 @@ mindmap2: false
   <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化；QMT 行情 / 交易接口、逐 bar 回放撮合、事务化模拟账本与做T 配对。</p>
   <p><strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路 —— 召回（ALS / Item2Vec / Swing）、排序（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、多目标优化；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
   <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造、Slot 级 F1 / 文本 BLEU 双口径评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling 与 LangGraph Agent 编排。</p>
+</div>
+
+---
+
+## **专业证书**
+
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>大模型：</strong>人工智能—大模型与 AIGC（高级）</p>
+    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
+  </div>
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
+    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
+  </div>
 </div>
 
 ---
@@ -365,19 +381,6 @@ p { margin-bottom: 0.8em; }
 - **项目效果：** 精准营销贡献销售额占比达 **30%**，预流失用户挽回率提升 **20%**。
 
 ---
-
-## **专业证书**
-
-<div style="display: flex; justify-content: space-between;">
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>工信部（高级）：</strong>人工智能—大模型与 AIGC</p>
-    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
-  </div>
-  <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
-    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
-  </div>
-</div>
 
 ## **荣誉奖项**
 
