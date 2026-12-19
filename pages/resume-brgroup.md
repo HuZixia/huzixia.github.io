@@ -6,6 +6,7 @@ keywords: Resume, 推荐算法, 大模型微调
 comments: true
 menu: 简历
 permalink: /resume/
+published: false
 mermaid: false
 sequence: false
 flow: false

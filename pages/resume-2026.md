@@ -6,6 +6,7 @@ keywords: Resume, 量化投研, 量化研究员, 量化算法工程师, LightGBM
 comments: true
 menu: 简历
 permalink: /resume/
+published: false
 visit-stat: hidden
 mermaid: false
 sequence: false
