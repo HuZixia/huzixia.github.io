@@ -17,105 +17,134 @@ mindmap: false
 mindmap2: false
 ---
 
-:woman_technologist: **Hi 👋 there, I'm** **[huzixia](https://huzixia.github.io/)** <img height="30" src="../images/work.gif" alt="" />
+<div align="center">
 
-[![](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);胡同学祝您心想事成!&center=true&size=27)](https://huzixia.github.io/)
+:woman_technologist: <strong>Hi 👋 there, I'm</strong> <strong><a href="https://huzixia.github.io/">huzixia</a></strong> <img height="30" src="../images/work.gif" />
 
-[![](https://img.shields.io/badge/Website-博客-orange)](https://huzixia.github.io/)  [![](https://img.shields.io/badge/ZhiHu-知乎-blue)](https://www.zhihu.com/people/hu-zi-xia-91)  [![](https://img.shields.io/badge/GitHub-code-white)](https://github.com/HuZixia)  [![](https://img.shields.io/badge/CnBlog-博客园-yellow)](https://www.cnblogs.com/huzixia) 
+<div>&nbsp;</div>
+
+  <!-- dynamic typing effect 动态打字效果 -->
+  <div>
+    <a href="https://huzixia.github.io/">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=console.log(%22Hello%2C%20World%22);胡同学祝您心想事成!&center=true&size=27" />
+    </a>
+  </div>
+  <!-- profile logo 个人资料徽标 -->
+  <div>
+    <a href="https://huzixia.github.io/"><img src="https://img.shields.io/badge/Website-博客-orange" /></a>&emsp;
+    <a href="https://www.zhihu.com/people/hu-zi-xia-91"><img src="https://img.shields.io/badge/ZhiHu-知乎-blue" /></a>&emsp;
+    <a href="https://github.com/HuZixia"><img src="https://img.shields.io/badge/GitHub-code-white" /></a>&emsp;
+    <a href="https://www.cnblogs.com/huzixia"><img src="https://img.shields.io/badge/CnBlog-博客园-yellow" /></a>&emsp;
+
+  </div>
+
+</div>
 
 ## **求职意向**
 
-<strong>岗位：</strong>高级量化研究员 / 量化算法工程师
-
-<strong>坐标：</strong>北京
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>岗位：</strong>高级量化研究员 / 量化算法工程师</p>
+  </div>
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>坐标：</strong>北京</p>
+  </div>
+</div>
 
 ## **基本信息**
 
-<strong>姓名：</strong>胡紫霞
-
-<strong>电话 / 微信：</strong>17600431688
-
-<strong>邮箱：</strong>zixiahu2024@gmail.com
-
-<strong>英语：</strong>GRE, CET-6
-
-<strong>教育：</strong>中国农业大学 985 硕士
-
-<strong>工龄：</strong>10 年算法研发
-
-<strong>方向：</strong>量化投研 / 推荐算法
-
-<strong>Code：</strong>MetaGPT 代码贡献者
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>姓名：</strong>胡紫霞</p>
+    <p><strong>电话 / 微信：</strong>17600431688</p>
+    <p><strong>邮箱：</strong>zixiahu2024@gmail.com</p>
+    <p><strong>英语：</strong>GRE, CET-6</p>
+  </div>
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>教育：</strong>中国农业大学 985 硕士</p>
+    <p><strong>工龄：</strong>10 年算法研发</p>
+    <p><strong>方向：</strong>量化投研 / 推荐算法</p>
+    <p><strong>Code：</strong>MetaGPT 代码贡献者</p>
+  </div>
+</div>
 
 ## **核心成果**
 
-<strong>量化投研（2025—至今）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 0.92 / MDD −35.7% vs 基准 −37.0% / 102 个非重叠 20 日批次）；跨资产轮动（5 只 ETF 20 日动量取前 2，dev 选参 / val 一次性验证）val 年化超额 +14.6%（95%CI [4.58%, 25.60%] / MDD −13.5% / Sharpe 1.00 / 6/6 年为正）；中证1000 指数增强（2021—2026 逐年滚动样本外）对指数年化超额 +4.86pp、TE 2.36%（对自由流通加权基准 IR 1.06 / t=2.52），绝对回撤 −34.75% vs 指数 −43.34%；大盘择时（2021-04→2026-11 回测）净值 +14.0% vs 沪深300 −21.2%（超额 +35.2pp）；大盘纸面跟踪 20 日方向准确率 82.2%（单一下跌段）；个股前瞻 45 个到期 20 日批次 RankIC 0.162 / 91.1% 为正（独立观测有限）。
-
-<strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +24%、人均毛利 +51%。
-
-<strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，兼具大模型微调、RAG 与多 Agent 编排的工程落地能力，为量化研究提供扎实的工程与统计基础。
+<div style="line-height: 1.2; margin: 0;">
+  <p><strong>量化投研（2025—至今）：</strong>个股 Top50 行业中性组合样本外扣费年化净超额 +14.2%（IR 0.92 / MDD −35.7% vs 基准 −37.0% / 102 个非重叠 20 日批次）；跨资产轮动（5 只 ETF 20 日动量取前 2，dev 选参 / val 一次性验证）val 年化超额 +14.6%（95%CI [4.58%, 25.60%] / MDD −13.5% / Sharpe 1.00 / 6/6 年为正）；中证1000 指数增强（2021—2026 逐年滚动样本外）对指数年化超额 +4.86pp、TE 2.36%（对自由流通加权基准 IR 1.06 / t=2.52），绝对回撤 −34.75% vs 指数 −43.34%；大盘择时（2021-04→2026-11 回测）净值 +14.0% vs 沪深300 −21.2%（超额 +35.2pp）；大盘纸面跟踪 20 日方向准确率 82.2%（单一下跌段）；个股前瞻 45 个到期 20 日批次 RankIC 0.162 / 91.1% 为正（独立观测有限）。</p>
+  <p><strong>金融智能路由（2024—2025）：</strong>进件路由单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元；提现路由人均放款 +3%~5%、累计增量超 600 万元；VIVO / 钱小乐渠道 A/B 实测人均放款 +24%、人均毛利 +51%。</p>
+  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万；电商推荐 CTR +35%、购买转化 +25%。十年算法工程与建模经验，兼具大模型微调、RAG 与多 Agent 编排的工程落地能力，为量化研究提供扎实的工程与统计基础。</p>
+</div>
 
 ## **专业证书**
 
-<strong>工信部（高级）：</strong>人工智能—大模型与 AIGC
-
-<strong>大数据：</strong>工信部大数据分析师（高级）
-
-<strong>Agent：</strong>AI Agent Developer 证书
-
-<strong>Microsoft：</strong>AI Applied Skills 证书
+<div style="display: flex; justify-content: space-between;">
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>工信部（高级）：</strong>人工智能—大模型与 AIGC</p>
+    <p><strong>大数据：</strong>工信部大数据分析师（高级）</p>
+  </div>
+  <div style="width: 48%; line-height: 1.2; margin: 0;">
+    <p><strong>Agent：</strong>AI Agent Developer 证书</p>
+    <p><strong>Microsoft：</strong>AI Applied Skills 证书</p>
+  </div>
+</div>
 
 ## **荣誉奖项**
 
-<strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）
-
-<strong>开源社区：</strong>动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）
-
-<strong>企业荣誉：</strong>多次荣获企业年度 A 级绩效奖、杰出贡献奖、季度之星
-
-<strong>学校荣誉：</strong>多次 荣获国家奖学金、国家励志奖学金等
+<div style="display: flex; justify-content: space-between;">
+  <div style="line-height: 1.2; margin: 0;">
+    <p><strong>AI创客松：</strong>Multi-Agent for X 最佳人气奖 （阿里云 & 魔搭社区 & Datawhale）</p>
+    <p><strong>开源社区：</strong>动手学 AI 视频生成 最佳视频奖 （Datawhale & 奇想星球）</p>
+    <p><strong>企业荣誉：</strong>多次荣获企业年度 A 级绩效奖、杰出贡献奖、季度之星</p>
+    <p><strong>学校荣誉：</strong>多次 荣获国家奖学金、国家励志奖学金等</p>
+  </div>
+</div>
 
 ## **教育信息**
 
-**中国农业大学** · 985 · 硕士 · 预防兽医学
+<div style="display: flex; justify-content: space-between;">
+    <p><strong>中国农业大学</strong> · 985 · 硕士 · 预防兽医学</p>
+    <p><strong>2014 — 2016</strong></p>
+</div>
 
-**2014 — 2016**
-
-**安徽农业大学** · 学士 · 动物医学（本科期间修读财务管理双学位）
-
-**2010 — 2014**
+<div style="display: flex; justify-content: space-between;">
+    <p><strong>安徽农业大学</strong> · 学士 · 动物医学（本科期间修读财务管理双学位）</p>
+    <p><strong>2010 — 2014</strong></p>
+</div>
 
 ---
 
 ## **核心能力**
 
-<strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，以“证伪优先、口径透明”为准则：调参与选因子统一走样本外验证、成本敏感性与过拟合检测，结论按真实成本打折；建立不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。
-
-<strong>从 0 到 1 系统落地：</strong>主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成量化看板、多模型研究、AI 量化系统与模拟交易平台四个系统。
-
-<strong>业务核心指标转化：</strong>擅长把算法效果翻译成可验收的收益：先定口径与验收指标，再以 A/B 或样本外账本证明增量 —— 进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%；量化侧以超额、回撤与 IR 验收。
-
-<strong>实验治理与工程化：</strong>设计指标体系与显著性检验（HAC / t 检验），以问题优先级清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合。
-
-<strong>全栈量化技术广度：</strong>系统覆盖从数据获取与清洗、Backtrader 回测引擎、Talib 技术指标，到海龟 / 缠论 / 网格 / 多因子策略、XGBoost / LightGBM 因子挖掘、MASTER 等论文复现、DQN 强化学习择时与 TWAP 智能拆单、QuantStats 绩效归因的完整链路，具备从策略研究到实盘接口的独立落地能力。
+<div style="line-height: 1.2; margin: 0;">
+  <p><strong>量化研究全链路：</strong>独立完成“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”闭环，以“证伪优先、口径透明”为准则：调参与选因子统一走样本外验证、成本敏感性与过拟合检测，结论按真实成本打折；建立不可变发布快照（PIT）、前视偏差治理与显著性披露纪律，坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
+  <p><strong>从 0 到 1 系统落地：</strong>主导推荐系统与智能路由从样本构建、特征挖掘到上线与 A/B 校验的全链路，累计上线 100+ 次模型迭代；将“口径一致、证据分级”的方法论迁移至 A 股量化，独立建成量化看板、多模型研究、AI 量化系统与模拟交易平台四个系统。</p>
+  <p><strong>业务核心指标转化：</strong>擅长把算法效果翻译成可验收的收益：先定口径与验收指标，再以 A/B 或样本外账本证明增量 —— 进件路由放款增量超 2 亿元、店长直聘转化率 +100% / +150%、电商 CTR +35%；量化侧以超额、回撤与 IR 验收。</p>
+  <p><strong>实验治理与工程化：</strong>设计指标体系与显著性检验（HAC / t 检验），以问题优先级清单与样本门槛纪律驱动迭代，样本不足时主动冻结参数而非过拟合。</p>
+  <p><strong>全栈量化技术广度：</strong>系统覆盖从数据获取与清洗、Backtrader 回测引擎、Talib 技术指标，到海龟 / 缠论 / 网格 / 多因子策略、XGBoost / LightGBM 因子挖掘、MASTER 等论文复现、DQN 强化学习择时与 TWAP 智能拆单、QuantStats 绩效归因的完整链路，具备从策略研究到实盘接口的独立落地能力。</p>
+</div>
 
 ## **专业技能**
 
-<strong>量化研究（核心）：</strong>精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警。
-
-<strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。
-
-<strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路，方法横跨机器学习、深度学习、强化学习与多目标优化 —— 召回（ALS / Item2Vec / Swing）、排序（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、强化学习（进化策略 / DDPG）；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。
-
-<strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造、Slot 级 F1 / 文本 BLEU 双口径评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling、LangGraph Agent 编排与多模态生成（Diffusion / TTS / DALL-E / GPT-4V）。
+<div style="line-height: 1.2; margin: 0;">
+  <p><strong>量化研究（核心）：</strong>精通 A 股量化全链路 —— QMT 数据工程、LightGBM / 多因子横截面建模、Walk-Forward / Embargo、PIT 不可变快照、前视偏差治理、成本阶梯 / HAC 显著性检验、Brinson–Fachler / Carino 归因、缠论 / 波浪因果结构识别；研究方法涵盖时间衰减加权、因子 decay / 分行情状态检验、K 值单调性与 TopK 曲线、成本敏感性与组合优化约束（行业 / 风格中性、风险预算）、配对 CI / 安慰剂检验、滑点敏感性与样本门槛纪律；熟悉 Rank-IC / ICIR 与因子衰减预警。</p>
+  <p><strong>编程与数据工程：</strong>熟练 Python、SQL、Shell、Scala、Java；Polars / Pandas / Parquet / mmap 高性能数据管道，多进程与缓存优化；Hive、Hadoop、Spark、Flink 与特征仓库、BI 指标体系；Flask / FastAPI / Starlette 服务化。</p>
+  <p><strong>推荐算法与模型：</strong>覆盖召回 / 排序 / 重排全链路，方法横跨机器学习、深度学习、强化学习与多目标优化 —— 召回（ALS / Item2Vec / Swing）、排序（XGBoost / DeepFM / MMoE / PLE / Focal Loss）、强化学习（进化策略 / DDPG）；特征工程累计 1500+ 特征与 A/B 评估（AUC / GAUC / MAP / TopN）。</p>
+  <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / PEFT / SFT 微调与 DeepSpeed（ZeRO-1/2/3）分布式训练；对话数据清洗标注、微调格式构造、Slot 级 F1 / 文本 BLEU 双口径评估；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling、LangGraph Agent 编排与多模态生成（Diffusion / TTS / DALL-E / GPT-4V）。</p>
+</div>
 
 ---
 
 ## **工作经历**
 
-**资深算法工程师 — 北京自由域智能科技有限公司**
+<style>
+p { margin-bottom: 0.8em; }
+</style>
 
-**2025 — 至今**
+<div style="display: flex; justify-content: space-between;">
+    <p style="font-size: 20px;"><strong>资深算法工程师 — 北京自由域智能科技有限公司</strong></p> 
+    <p style="font-size: 20px;"><strong>2025 — 至今</strong></p>
+</div>
 
 负责 A 股量化投研的核心算法研发与系统落地，独立完成量化看板、多模型研究系统、CASE-AI 量化系统、量化交易平台四个项目，打通“数据 → 特征 → 模型 → 组合 → 归因 → 交易验证”全链路。**工具栈上**以 QMT 行情 + 自建 Mysql / Parquet 分层仓库为数据底座，回测 / 因子框架与模拟撮合均为自研（Walk-Forward、PIT 快照、逐 bar 回放），具备从数据工程到策略验证的独立交付能力。**研究方法上**成体系地运用时间衰减加权、因子 decay 与分行情状态检验、K 值单调性 / TopK 曲线、成本敏感性与组合优化约束、Walk-Forward 过拟合检测与样本门槛纪律，以“证伪优先、口径透明”而非“调参寻优”为准则。
 
@@ -175,9 +204,10 @@ mindmap2: false
 
 ---
 
-**资深算法工程师 — 百融云创科技股份有限公司 — 杰出贡献奖**
-
-**2024 — 2025**
+<div style="display: flex; justify-content: space-between;">
+    <p style="font-size: 20px;"><strong>资深算法工程师 — 百融云创科技股份有限公司 — 杰出贡献奖</strong></p> 
+    <p style="font-size: 20px;"><strong>2024 — 2025</strong></p>
+</div>
 
 在百融云创信贷云业务线，负责榕树与场景金融等核心渠道的机构智能路由，从 0 到 1 完成撞库、进件、提现全流程的算法设计与优化：进件路由单渠道人均放款普遍提升 3%~5%、最优渠道达 +30%，支撑榕树放款增量超 2 亿元；提现路由累计增量超 600 万元；并主导智能营销系统方案设计，探索大模型在文案生成与精准触达的应用。该阶段强化了对 **A/B 实验、多目标建模与因果归因** 的实务能力。
 
@@ -231,9 +261,10 @@ mindmap2: false
 
 ---
 
-**高级算法工程师 — 北京海纳金川科技有限公司**
-
-**2023 — 2024**
+<div style="display: flex; justify-content: space-between;">
+    <p style="font-size: 20px;"><strong>高级算法工程师 — 北京海纳金川科技有限公司</strong></p> 
+    <p style="font-size: 20px;"><strong>2023 — 2024</strong></p>
+</div>
 
 在科技平台工作期间，负责将大模型应用到实际项目，涵盖大模型微调、智能客服、视频生成与专家系统等方向，聚焦智能化水平、内容生成能力与用户体验的提升。
 
@@ -280,9 +311,10 @@ mindmap2: false
 
 ---
 
-**高级算法工程师 — 北京华品博睿网络技术有限公司 — 优秀员工奖**
-
-**2018 — 2023**
+<div style="display: flex; justify-content: space-between;">
+    <p style="font-size: 20px;"><strong>高级算法工程师 — 北京华品博睿网络技术有限公司 — 优秀员工奖</strong></p> 
+    <p style="font-size: 20px;"><strong>2018 — 2023</strong></p>
+</div>
 
 在招聘平台任职期间，负责店长直聘、BOSS直聘、蓝领交付三大核心业务线的推荐系统建设与优化工作，涵盖召回、粗排、精排、重排等完整链路，推动用户招聘求职体验与商业指标的持续增长。通过设计模型架构、构建样本体系、开发特征工程、挖掘数据价值，最终落地精细化增长策略，实现核心业务指标的规模化提升。
 
@@ -369,9 +401,10 @@ mindmap2: false
 
 ---
 
-**算法工程师 — 必要科技有限公司**
-
-**2016 — 2018**
+<div style="display: flex; justify-content: space-between;">
+    <p style="font-size: 20px;"><strong>算法工程师 — 必要科技有限公司</strong></p> 
+    <p style="font-size: 20px;"><strong>2016 — 2018</strong></p>
+</div>
 
 担任电商平台算法工程师，负责用户画像、数据分析及推荐系统的设计和优化工作。通过精准用户画像和深入数据分析，优化推荐算法和个性化策略，提高推荐系统的准确度和效率。根据用户标签进行精准营销，提升购买率，减少流失率。通过持续的模型优化和策略调整，提升业务目标和用户体验。
 
