@@ -47,7 +47,7 @@ print_title: 个人简历 · 推荐算法
     <p><strong>岗位：</strong>推荐算法 / 搜广推（召回 · 排序 · 重排）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>坐标：</strong>北京　·　<strong>期望年薪：</strong>120 万</p>
+    <p><strong>坐标：</strong>北京</p>
   </div>
 </div>
 

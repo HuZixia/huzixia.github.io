@@ -15,6 +15,8 @@ mathjax: false
 mindmap: false
 mindmap2: false
 ---
+print_role: 高级算法研究员 / 高级算法工程师
+---
 
 <div align="center">
 
@@ -43,7 +45,7 @@ mindmap2: false
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>高级量化研究员 / 量化算法工程师</p>
+    <p><strong>岗位：</strong>高级算法研究员 / 高级算法工程师</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
