@@ -1,6 +1,6 @@
 ---
 layout: resume
-title: 个人简历 · 大模型算法
+title: 个人简历 · 大模型应用
 description: 胡紫霞 · 大模型应用 / Agent 方向简历
 keywords: 大模型, LLM, Agent, RAG, 微调, LoRA, SFT, LangGraph, Function Calling, Prompt, 多模态
 comments: false
@@ -11,10 +11,10 @@ mermaid: false
 sequence: false
 flow: false
 mathjax: false
+print_role: 大模型算法工程师 / LLM 应用与 Agent
+print_title: 个人简历 · 大模型应用
 mindmap: false
 mindmap2: false
-print_role: 大模型算法工程师 / LLM 应用与 Agent
-print_title: 个人简历 · 大模型算法
 ---
 
 <div align="center">
@@ -44,7 +44,7 @@ print_title: 个人简历 · 大模型算法
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>大模型算法工程师（应用与 Agent 方向）</p>
+    <p><strong>岗位：</strong>高级大模型算法工程师（应用与 Agent 方向）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
@@ -65,7 +65,7 @@ print_title: 个人简历 · 大模型算法
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>教育：</strong>中国农业大学 985 硕士</p>
     <p><strong>工龄：</strong>10 年算法研发</p>
-    <p><strong>方向：</strong>大模型应用 / Agent 工程</p>
+    <p><strong>方向：</strong>大模型应用 / Agent 工程化 / RAG</p>
     <p><strong>Code：</strong>MetaGPT 代码贡献者</p>
   </div>
 </div>
@@ -130,9 +130,9 @@ p { margin-bottom: 0.8em; }
     <p style="font-size: 20px;"><strong>2025 — 至今</strong></p>
 </div>
 
-负责 A 股量化投研与系统落地，独立完成四个项目；其中 LLM Agent 是贯穿研究、复盘与交易研判的一层：LangGraph 晨会流水线、独立 chat worker 投研对话、交易侧结构化研判与可验证判断结算。工程底座为 FastAPI / MySQL / SQLite WAL / 多进程与自研回测框架，具备把 Agent 做到“有预算、有校验、有降级、可结算”的落地能力。
+负责 A 股 AI 量化研究与交易系统建设；其中 LLM Agent 是贯穿研究、复盘与交易研判的一层：LangGraph 晨会流水线、独立 chat worker 投研对话、交易侧结构化研判与可验证判断结算。工程底座为 FastAPI / MySQL / SQLite WAL / 多进程与自研回测框架，具备把 Agent 做到“有预算、有校验、有降级、可结算”的落地能力。
 
-### 项目一：量化系统（Agent 编排与投研对话）
+### 项目一：AI 工作台与 Agent 编排
 
 - **项目技术：** FastAPI + Uvicorn + Jinja2/Tailwind/Alpine + LangGraph + QMT（共享内存 / HTTP / miniQMT）+ MySQL + APScheduler + 策略注册中心 + 三层账本隔离 + YAML 热加载 + 多级告警
 - **项目简介：** 面向模拟盘验证与实盘接入的 AI 量化工作台，集成实盘监控、回测、复盘、投研对话、晨会分析、系统状态六大模块，注册 8 组 22 个策略；以“同一策略签名、同一评估器、单一状态契约”保证主循环 / 回测 / Walk-Forward 口径一致。
@@ -155,23 +155,10 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-### 项目三：量化模型
+### 项目三：工程底座与模型评估
 
-- **项目技术：** LightGBM + Walk-Forward/Embargo + 不可变发布快照（PIT） + 成本阶梯 / 块自助 CI / HAC 检验 + 跨资产动量轮动 + 多进程数据工程（parquet 按年分片 / mmap） + 输入指纹增量调度 + 9 页静态看板
-- **项目简介：** 一条命令完成“数据清洗 → 特征工程 → 三模型 walk-forward 训练 → 预测发布 → 归因复盘 → 9 页静态看板”；核心设计是“口径完整、证据分级”，严格区分回测、样本外、滚动模拟盘与真实资金实盘。
-- **职责描述：**
-  - **个股模型：** 全 A 横截面 LightGBM 排序，逐折样本外 IC 0.144 / ICIR 1.03（t=32.6）；102 个非重叠 20 日批次年化净超额 +14.2% / IR 0.92。
-  - **跨资产与择时：** 5 只 ETF 动量轮动 dev 选参 / val 一次性验证，val 年化超额 +14.64%（95%CI [4.58%, 25.60%]）；大盘择时 2021-04→2026-11 净值 +14.0% vs 沪深300 −21.2%（超额 +35.2pp）。
-
----
-
-### 项目四：量化看板
-
-- **项目技术：** Python（Polars / Pandas / Flask / LightGBM） + Parquet 分层缓存 + Rank-IC/ICIR 多因子框架 + 三重障碍标签 + Walk-Forward + 声明式 DAG / fail-closed 质量门禁 + 原生 JS / ECharts
-- **项目简介：** A 股量化研究与每日决策看板，收盘后一条命令完成“数据体检 → 15 任务全链刷新 → 模型重训与评分 → 页面预建 → 质量门禁”，提供大盘择时、板块轮动、热点预测、全市场选股、个股五维评分、持仓诊断、业绩归因、ETF 轮动九大视图。
-- **职责描述：**
-  - **质量门禁：** 声明式 DAG + fail-closed 门禁，任一数据体检不通过即中止发布，避免坏数据进入模型与页面。
-  - **选股与评分：** 每日约 5200 只评分快照冻结留档；五维评分权重由 Rank-IC → ICIR 回测动态生成，叠加无前视信号胜率（8218 只 / 11.97 万确认事件，1 买 20 日 63.7%）。
+- **工程规模：** 约 5.1 万行 Python、860+ 单测；FastAPI / Starlette 服务化、MySQL + SQLite WAL 任务队列、Polars / Parquet / mmap 数据管道、QMT 多源行情接入。
+- **评估与门禁：** Walk-Forward / Embargo、PIT 不可变快照、成本阶梯 / HAC 检验、Brinson–Fachler / Carino 归因；声明式 DAG + fail-closed 质量门禁 —— 为模型与 Agent 输出提供统一口径与可验证结算。
 
 ---
 

@@ -11,10 +11,10 @@ mermaid: false
 sequence: false
 flow: false
 mathjax: false
-mindmap: false
-mindmap2: false
 print_role: 策略算法 / 决策算法
 print_title: 个人简历 · 策略算法
+mindmap: false
+mindmap2: false
 ---
 
 <div align="center">
@@ -44,7 +44,7 @@ print_title: 个人简历 · 策略算法
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>策略算法 / 决策算法（智能路由 · 流量分配 · 多目标寻优）</p>
+    <p><strong>岗位：</strong>高级策略算法工程师 / 决策算法（信贷策略 · 流量分配 · 多目标寻优）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
@@ -65,7 +65,7 @@ print_title: 个人简历 · 策略算法
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>教育：</strong>中国农业大学 985 硕士</p>
     <p><strong>工龄：</strong>10 年算法研发</p>
-    <p><strong>方向：</strong>策略算法 / 推荐系统</p>
+    <p><strong>方向：</strong>策略算法 / 决策算法</p>
     <p><strong>Code：</strong>MetaGPT 代码贡献者</p>
   </div>
 </div>
@@ -88,7 +88,7 @@ print_title: 个人简历 · 策略算法
   <p><strong>约束下的最优分配：</strong>把“给谁、给多少、怎么排”抽象成带约束的优化问题 —— 渠道智能分发（20+ 渠道、10%~50% 流量区间配置）、线索全局匹配（Gurobi 整数规划：可推荐关系 / 专员库容 / 分配次数约束）、多目标排序与重排；同一套方法可迁移到额度、定价、流量与预算分配场景。</p>
   <p><strong>多目标与在线寻优：</strong>MTL 多目标融合（查看 / 开聊 / 回复 / 达成 / 拒绝）与样本权重调优（list:det:add:chat:succ = 1:1:3:9:27:81，Focal Loss）；PSO 离线全局寻优、CEM 在线寻优（只定义策略参数与 reward，直接优化线上转化）、(1+1)-ES 进化策略、DDPG 强化学习；帕累托融合与主次模型级联解耦。</p>
   <p><strong>增量评估与实验：</strong>A/B 实验设计（10%~50% 流量区间、天级效果分析）、离线与线上指标对齐（GAUC / MAP / TopN 拟合线上）、增量归因与口径对齐；坚持“回测 / 样本外 / 模拟盘 / 实盘”证据分级，不把统计显著当业务收益。</p>
-  <p><strong>策略工程化：</strong>规则 / 策略与模型解耦、上线 100+ 次模型迭代、每日自动回测与质量门禁、信号与成交分离记账、全链路可追踪；能独立把策略从假设做到线上闭环。</p>
+  <p><strong>策略工程化与协作：</strong>0→1 主导推荐系统与 20+ 渠道智能路由建设，联动产品 / 运营 / 研发推动上线；规则 / 策略与模型解耦、累计上线 100+ 次模型迭代、每日自动回测与质量门禁、信号与成交分离记账、全链路可追踪；能独立把策略从假设做到线上闭环。</p>
 </div>
 
 ---
@@ -144,7 +144,7 @@ p { margin-bottom: 0.8em; }
 
 - **项目简介：** 一条命令完成“清洗 → 特征 → 三模型 walk-forward → 预测发布 → 归因复盘 → 9 页看板”，收益附 MDD / 换手 / 容量 / 成本，严格区分回测、样本外、滚动模拟盘与实盘。
 - **个股模型：** 全 A 横截面排序，逐折样本外 IC 0.144 / ICIR 1.03（t=32.6）；102 个非重叠 20 日批次 **年化净超额 +14.2% / IR 0.92**；K 值单调性实验证伪“头部集中”后定为 Top50 + 单行业 ≤3。
-- **跨资产轮动：** 5 只 ETF 动量取前 2，dev 选参、val 一次性验证 **年化 13.85% / 超额 +14.64%（95%CI [4.58%, 25.60%]）/ MDD −13.55%**；30bp 成本下超额归零、20bp 仍 +6.21% —— 成本敏感性直接决定策略是否可用。
+- **跨资产轮动：** 5 只 ETF 动量取前 2，dev 选参、val 一次性验证 **年化 13.85% / 超额 +14.64%（95%CI [4.58%, 25.60%]）/ MDD −13.55%**；日均换手 23%，30bp 成本下超额被抹平 —— 成本敏感性直接决定策略是否可用。
 
 ---
 

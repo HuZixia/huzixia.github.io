@@ -11,10 +11,10 @@ mermaid: false
 sequence: false
 flow: false
 mathjax: false
-mindmap: false
-mindmap2: false
 print_role: 推荐算法 / 搜广推
 print_title: 个人简历 · 推荐算法
+mindmap: false
+mindmap2: false
 ---
 
 <div align="center">
@@ -44,7 +44,7 @@ print_title: 个人简历 · 推荐算法
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>推荐算法 / 搜广推（召回 · 排序 · 重排）</p>
+    <p><strong>岗位：</strong>高级推荐算法工程师 / 搜广推（召回 · 排序 · 重排）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
@@ -65,7 +65,7 @@ print_title: 个人简历 · 推荐算法
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>教育：</strong>中国农业大学 985 硕士</p>
     <p><strong>工龄：</strong>10 年算法研发</p>
-    <p><strong>方向：</strong>推荐算法 / 决策算法</p>
+    <p><strong>方向：</strong>推荐算法 / 搜广推</p>
     <p><strong>Code：</strong>MetaGPT 代码贡献者</p>
   </div>
 </div>
@@ -77,7 +77,7 @@ print_title: 个人简历 · 推荐算法
 <div style="line-height: 1.2; margin: 0;">
   <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万、转化率 +30% / +50%；重排多目标融合使同三级类曝光占比 +9.94% / +15.77%、item 平均曝光 −3.21%；蓝领排序线上人均查看 +10.31%、达成 +8.38%；电商推荐 CTR +35%、购买转化 +25%。</p>
   <p><strong>决策与实验（2024—2025）：</strong>20+ 进件渠道智能路由与提现路由，多目标 + 分层 A/B，单渠道人均放款 +3%~5%、最优 +30%，榕树放款增量超 2 亿元、提现累计增量超 600 万元；VIVO 人均毛利 +61.4%、钱小乐人均放款 +23.6%。</p>
-  <p><strong>大模型与量化（2023—至今）：</strong>LoRA / QLoRA / P-Tuning V2 + DeepSpeed 微调、RAG 智能客服、LangGraph Agent；独立建成 4 个量化系统（22 策略、约 5.1 万行 Python），坚持样本外 / 成本 / 归因口径。</p>
+  <p><strong>大模型与系统（2023—至今）：</strong>LoRA / QLoRA / P-Tuning V2 + DeepSpeed 微调、RAG 智能客服（Function Calling + 多路检索重排）、LangGraph Agent 编排；独立建成 AI 量化研究与交易系统（约 5.1 万行 Python / 860+ 单测），具备把 LLM 能力与统一评估体系接入推荐链路的工程基础。</p>
 </div>
 
 ---
@@ -130,12 +130,11 @@ p { margin-bottom: 0.8em; }
     <p style="font-size: 20px;"><strong>2025 — 至今</strong></p>
 </div>
 
-负责 A 股量化投研与系统落地，独立完成看板、模型、系统、交易四个项目：自研回测 / 因子框架、逐 bar 回放撮合、三层账本与统一评估器，坚持样本外与成本口径。工程与评估能力可直接迁移到推荐系统的特征、样本与在线实验体系。
+负责 A 股 AI 量化研究与交易系统的从 0 到 1 建设；该阶段的工程与评估体系可直接迁移到推荐系统 —— 大规模分层数据管道、统一评估器、离线 / 上线口径一致与 LLM Agent 编排。
 
-- **量化看板：** 大盘择时（LightGBM + walk-forward）2021-04→2026-11 超额 +35.2pp；板块多因子行业池 20 日超额 +2.96%、胜率 68.5%；全市场 ~5200 只每日评分，TOP5 20 日超额 +3.4~+4.8pp。
-- **量化模型：** 个股横截面模型样本外 IC 0.144 / ICIR 1.03，102 个非重叠 20 日批次年化净超额 +14.2% / IR 0.92；跨资产轮动 val 年化超额 +14.64%。
-- **量化系统：** FastAPI + LangGraph + MySQL + 策略注册中心，8 组 22 个策略共用同一评估器；三层账本、信号与成交分离、APScheduler 8 个定时 job。
-- **量化交易：** 单进程 Runtime（采集 / 分析 + Web 只读线程），QMT 主源约 1.9s 拉全市场快照；LLM Agent 固定 JSON Schema + 事实核对 + Token 预算，可验证判断到期按日线收盘结算。
+- **工程与数据底座：** 独立完成约 5.1 万行 Python、860+ 单测；FastAPI + MySQL + SQLite WAL 任务队列、多进程调度、事务账本与逐 bar 回放；覆盖全市场约 5,200 只标的的每日特征 / 评分快照。
+- **多目标与统一评估：** 8 组 22 个策略共用同一评估器，主循环 / 回测 / walk-forward 口径一致；分层决策（大盘档位 → 风险预算 → 板块优先 → 个股策略）+ 5 个带声明策略，强调离线指标与上线口径对齐。
+- **LLM Agent 工程化：** LangGraph 晨会流水线（行业 → 选股 → 报告 → 推送）与独立 chat worker；固定 JSON Schema、事实核对、Token 预算、超时熔断与模型降级；累计 550 次调用、校验无效 0、日均 Token 83 万→11 万。
 
 ---
 
