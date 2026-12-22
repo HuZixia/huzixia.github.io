@@ -12,10 +12,9 @@ mermaid: false
 sequence: false
 flow: false
 mathjax: false
+print_role: 高级算法研究员 / 高级算法工程师
 mindmap: false
 mindmap2: false
----
-print_role: 高级算法研究员 / 高级算法工程师
 ---
 
 <div align="center">
