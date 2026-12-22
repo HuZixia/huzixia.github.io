@@ -44,7 +44,7 @@ print_title: 个人简历 · 推荐算法
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>推荐算法 / 搜索推荐（召回 · 排序 · 重排 · 多目标）</p>
+    <p><strong>岗位：</strong>推荐算法 / 搜广推（召回 · 排序 · 重排）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京　·　<strong>期望年薪：</strong>120 万</p>
@@ -228,7 +228,7 @@ p { margin-bottom: 0.8em; }
 ### 项目二：排序算法
 
 - **项目技术：** XGBoost + DeepFM + Focal Loss + PointWise + PairWise + MMoE + PLE + TFRA + AUC + MAP + TOPN
-- **项目简介：** 排序层对召回候选做精细排序，关注深度：采用 XGBoost 和 DeepFM 等模型，通过 Focal Loss 提高鲁棒性；采用多任务学习框架（MMoE、PLE），结合 PointWise 和 PairWise 两种排序方式，优化多目标排序效果。
+- **项目简介：** 排序层对召回候选做精细排序：XGBoost / DeepFM + Focal Loss 提升鲁棒性，MMoE / PLE 多任务框架结合 PointWise 与 PairWise 优化多目标排序效果。
 - **职责描述：**
   - **样本权重：** 采用 XGBoost 和 DeepFM 等模型，通过设置样本权重控制模型多个目标的倾向，样本权重根据样本比例以及离线评价指标调整；使用 Focal Loss 处理类别不平衡，增强难样本权重。
   - **多任务学习：** 结合查看、开聊、回复、达成、拒绝等多种目标学习：
@@ -245,11 +245,7 @@ p { margin-bottom: 0.8em; }
 - **项目技术：** ALS SimItem + Content SimItem + Item2Vec Attr + Swing + Mind + U2U2I + U2I2I + UserCF + ItemCF + 策略召回
 - **项目简介：** 召回层从物品库中筛选候选集合，关注广度：通过 ALS、Content、Item2Vec 等计算物品向量实现相似物品召回；采用 U2U2I、U2I2I 计算 user-item 相似度；各路子召回通过顺序融合、蛇形融合、自动融合提升效果。
 - **职责描述：**
-  - **SimItem：** 利用物品相似度召回：
-    - **ALS：** 选择用户查看和开聊行为，按 userid、itemid、score 做 ALS 分解，生成用户与物品隐向量。
-    - **Content：** 按物品属性匹配度合计总分（距离、相似度、薪资、年龄、学历、公司匹配度），扩大相似物品资源池。
-    - **Item2Vec：** 基于用户行为序列，增加 city、position、title 等 side information，构造 pair 对，利用 n-gram 特征训练 fasttext 得到 item 向量。
-    - **Swing：** user-item-user 结构比 itemCF 更稳定，额外考虑重合用户是否来自同一个小圈子，overlap(u1, u2) 越大越降权。
+  - **SimItem：** ALS（用户查看 / 开聊行为矩阵分解，生成用户与物品隐向量）、Content（按距离、薪资、年龄、学历、公司匹配度合计属性总分，扩大资源池）、Item2Vec（行为序列 + city / position / title 等 side info，构造 pair 对，n-gram 特征训练 fasttext）、Swing（user-item-user 结构更稳定，重合用户来自同一小圈子时降权）。
   - **向量召回：** Mind 根据用户行为与画像，通过胶囊网络生成多个兴趣向量；U2U2I、U2I2I 结合行为序列计算向量相似度。
   - **策略召回：** 基于距离、相似度、活跃度的策略召回，新物品 / 热门 / 冷启动 / 个性化召回。
 - **项目效果：** 相似职位召回完成 5 代迭代（ALS → 内容相似 → 融合 → Job2Vec 属性），Item2Vec / Job2Vec / Expect2Vec / Swing 多路线并行实验并全量上线，覆盖 B/C 端与蓝领 / 白领场景；配套 U2U2I、U2I2I、词包策略与过滤插件，以相似职位开聊 UV 率、人均开聊为验收指标。
