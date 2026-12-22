@@ -12,19 +12,19 @@ layout: default
     size: A4;
     margin: 16mm 12mm 14mm;
     @top-left {
-      content: "胡紫霞 · 量化研究员 / 量化算法工程师";
+      content: "胡紫霞 · {{ page.print_role | default: '量化研究员 / 量化算法工程师' }}";
       font-size: 7.5pt;
       color: #666;
       font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     @top-right {
-      content: "个人简历";
+      content: "{{ page.print_title | default: '个人简历' }}";
       font-size: 7.5pt;
       color: #666;
       font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
     }
     @bottom-left {
-      content: "https://huzixia.github.io/resume/";
+      content: "https://huzixia.github.io{{ page.url }}";
       font-size: 7.5pt;
       color: #666;
       font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
