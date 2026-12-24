@@ -44,7 +44,7 @@ mindmap2: false
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>增长算法负责人 / 运营算法专家（推荐 · 用户生命周期 · 商业化预估）</p>
+    <p><strong>岗位：</strong>运营算法专家 / 增长算法负责人（用户生命周期建模 · 商业化预估 · 内容个性化推荐）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
@@ -75,7 +75,7 @@ mindmap2: false
 ## **核心成果**
 
 <div style="line-height: 1.2; margin: 0;">
-  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万、转化率 +30% / +50%；蓝领交付日均 20 万条线索全局分配，入职转化率 +100%+；电商推荐 CTR +35%、购买转化 +25%、人均浏览时长 +15%；预流失用户画像挽回率 +20%。</p>
+  <p><strong>推荐与增长（2016—2023）：</strong>店长直聘 B/C 端 DAU 10 万→40 万 / 20 万→80 万、转化率 +100% / +150%；BOSS 直聘蓝领 B/C 端 DAU 80 万→100 万 / 150 万→200 万、转化率 +30% / +50%；蓝领交付日均 20 万条线索全局分配，入职转化率 +100%+；电商推荐 CTR +35%、购买转化 +25%、人均浏览时长 +15%；预流失用户画像挽回率 +20%；不活跃用户召回（喂奶模型）B 端 DAU +10%、C 端 DAU +4%。</p>
   <p><strong>流量分配与商业化（2024—2025）：</strong>主导 20+ 进件渠道智能路由与流量分配，单渠道人均放款普遍 +3%~5%、最优渠道 +30%，榕树放款增量超 2 亿元、场景金融增量超 1000 万元；提现路由人均放款 +3%~5%、累计增量超 600 万元；A/B 实测 VIVO 渠道人均毛利 +61.4%、钱小乐渠道人均放款 +23.6%、人均二次撞库 −7.4%。</p>
   <p><strong>内容闭环与 Agent（2023—2026）：</strong>大模型微调（LoRA / QLoRA / P-Tuning V2 / DeepSpeed）+ RAG（关键词 / 向量 / CrossEncoder 重排）+ Function Calling + 多 Agent 视频生成（Prompt 记忆增强角色与内容一致性）；LangGraph Agent 工程化 550 次调用、校验无效 0、总成本 $4.55、日均 Token 83 万→11 万；智能营销“内容生成→推送→效果反馈”闭环。</p>
   <p><strong>量化验证（2025—至今）：</strong>独立建成 4 个量化系统（22 策略、5.1 万行），以样本外 / 成本阶梯 / 归因口径做证据分级（回测与样本外，非实盘）；22 策略系统目前无明确收益，产出为评估体系与工程能力。</p>
@@ -87,9 +87,9 @@ mindmap2: false
 
 <div style="line-height: 1.2; margin: 0;">
   <p><strong>目标函数设计：</strong>把业务目标写成“收益 ÷ 成本 / 风险”的统一形式 —— eCPM、留存 × 付费（LTV / CAC）、放款毛利 / 坏账、夏普 / 卡玛 / 最大回撤；先定目标函数与约束，再求解、上线、验收，不把统计显著当业务收益。</p>
-  <p><strong>内容与用户推荐：</strong>召回—粗排—精排—重排全链路；MTL 多目标融合（查看 / 开聊 / 回复 / 达成 / 拒绝）与样本权重（list:det:add:chat:succ = 1:1:3:9:27:81，Focal Loss）；PSO / CEM / (1+1)-ES / DDPG 在线寻优；帕累托融合、级联解耦；从匹配性、活跃性、多样性评估推荐，方法适配角色 / 剧情 / 活动 / 礼包等内容池。</p>
+  <p><strong>内容个性化推荐与用户建模：</strong>召回—粗排—精排—重排全链路；MTL 多目标融合（查看 / 开聊 / 回复 / 达成 / 拒绝）与样本权重（list:det:add:chat:succ = 1:1:3:9:27:81，Focal Loss）；PSO / CEM / (1+1)-ES / DDPG 在线寻优；帕累托融合、级联解耦；从匹配性、活跃性、多样性评估推荐，方法适配角色 / 剧情 / 活动 / 礼包等内容池。</p>
   <p><strong>流量分配与增长：</strong>20+ 渠道智能分发、10%~50% 流量区间分层配置、线索全局匹配（Gurobi 整数规划：可推荐关系 / 专员库容 / 分配次数约束）；把“给谁、给多少、怎么排”抽象成带约束的优化问题，可迁移到内容、活动与投放预算分配。</p>
-  <p><strong>用户生命周期与商业化：</strong>新老客分层、二次撞库、提现 / 复购 / 召回、漏斗转化（曝光→互动→付费→复购）；用留存 / 复购 / 毛利口径做商业化预估，按 LTV / CAC / ROI 口径拆解回收周期；开发新老客实验指标与分析代码，支撑迭代决策。</p>
+  <p><strong>用户生命周期建模与商业化预估：</strong>新老客分层、二次撞库、提现 / 复购 / 召回、漏斗转化（曝光→互动→付费→复购）；流失 / 转化 / 付费概率预测与增长预测；用留存 / 复购 / 毛利口径做商业化预估，按 LTV / CAC / ROI 口径拆解回收周期；开发新老客实验指标与分析代码，支撑迭代决策。</p>
   <p><strong>A/B 实验与指标体系：</strong>A/B 实验设计（10%~50% 流量区间、天级效果分析）、离线与线上指标对齐（GAUC / MAP / TopN）、增量归因与口径对齐；指标树 / OEC / 护栏指标、分层与正交、样本量与多重检验；坚持回测 / 样本外 / 模拟盘 / 实盘证据分级。</p>
   <p><strong>策略工程化与大模型：</strong>0→1 主导推荐系统与 20+ 渠道智能路由建设，联动产品 / 运营 / 研发推动上线；规则 / 策略与模型解耦、累计上线 100+ 次模型迭代、1000+ 特征、每日自动回测与质量门禁；LLM 微调 / RAG / Function Calling / LangGraph Agent / Prompt 记忆与角色一致性。</p>
 </div>
@@ -102,7 +102,7 @@ mindmap2: false
   <p><strong>增长与推荐：</strong>召回 / 排序 / 重排、MTL（MMoE / PLE / ESMM）、在线寻优（PSO / CEM / (1+1)-ES / DDPG）、流量分配、分层 A/B、指标体系、增量归因、漏斗与留存分析。</p>
   <p><strong>用户与商业化：</strong>用户分层（新老客 / 漏斗 / 复购 / 召回 / 二次撞库）、留存与付费预估、LTV / CAC / ROI 口径、活动与礼包 ROI 评估、样本权重与类别不平衡（Focal Loss）。</p>
   <p><strong>建模与工程：</strong>熟练 Python、SQL、Shell、Scala、Java；XGBoost / DeepFM / MMoE / PLE / ESMM / TFRA；Hive / Hadoop / Spark / Flink；Flask / FastAPI / Starlette；Polars / Parquet / mmap 与多进程数据管道；QMT 行情交易接口、逐 bar 回放撮合、事务化账本。</p>
-  <p><strong>评估与归因：</strong>Walk-Forward / Embargo、PIT 不可变快照、成本阶梯 / HAC 显著性检验、配对 CI / 安慰剂检验、Brinson–Fachler / Carino 归因、Rank-IC / ICIR —— 用于判断策略是真有效还是过拟合。</p>
+  <p><strong>实验与因果评估：</strong>A/B 设计（分层 / 正交 / 10%~50% 流量区间）、随机留出（Holdout）、样本量与 MDE、多重检验校正、CUPED 方差缩减、增量归因（DID / PSM）、护栏指标；Walk-Forward / 样本外验证与 HAC 显著性检验。</p>
   <p><strong>大模型与 Agent：</strong>LoRA / QLoRA / P-Tuning V2 / DeepSpeed（ZeRO-1/2/3）微调；RAG（LangChain / Chromadb、关键词 + 向量 + CrossEncoder 重排）、Function Calling、LangGraph Agent 编排（晨会流水线、投研对话）、Prompt 记忆与角色一致性、多 Agent 视频生成。</p>
 </div>
 
@@ -296,4 +296,4 @@ p { margin-bottom: 0.8em; }
 
 ## **写在最后**
 
-十年算法工程，主线一直是“在约束下做最优分配”：推荐排序、渠道路由、线索全局匹配、内容与角色推荐。习惯先定目标函数与口径，再用 A/B 或样本外账本证明增量；近年把 LLM 用于内容生成、角色一致性与 Agent 自动化。期待增长算法 / 运营算法方向的机会。
+十年算法工程，主线一直是“在约束下做最优分配”：推荐排序、渠道路由、线索全局匹配、内容与角色推荐。习惯先定目标函数与口径，再用 A/B 或样本外账本证明增量；近年把 LLM 用于内容生成、角色一致性与 Agent 自动化。期待运营算法 / 增长算法方向的机会，对 AI 虚拟角色与互动内容产品的增长和商业化方向有明确兴趣。
