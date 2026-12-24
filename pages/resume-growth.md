@@ -44,7 +44,7 @@ mindmap2: false
 
 <div style="display: flex; justify-content: space-between;">
   <div style="width: 48%; line-height: 1.2; margin: 0;">
-    <p><strong>岗位：</strong>运营算法专家 / 增长算法负责人（用户生命周期建模 · 商业化预估 · 内容个性化推荐）</p>
+    <p><strong>岗位：</strong>运营算法专家 / 增长算法负责人（用户生命周期 · 商业化预估 · 内容个性化推荐）</p>
   </div>
   <div style="width: 48%; line-height: 1.2; margin: 0;">
     <p><strong>坐标：</strong>北京</p>
