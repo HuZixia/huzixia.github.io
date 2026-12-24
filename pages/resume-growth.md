@@ -250,7 +250,7 @@ p { margin-bottom: 0.8em; }
 
 - **项目技术：** ALS / Content / Item2Vec / Swing / Mind / U2U2I / U2I2I / UserCF / ItemCF / 词包策略召回
 - **召回策略：** SimItem（ALS 协同、Content 属性匹配、Item2Vec 带 side information + fasttext n-gram、Swing 考虑小圈子权重）、向量召回（Mind 胶囊网络多兴趣向量、U2U2I / U2I2I）、策略召回（距离 / 相似度 / 活跃度、新物品 / 热门 / 冷启动）；Item2Vec 聚合从「每个职位召回 top1000 再汇总」改为「向量求均值」，更贴近用户开聊职类分布、捕捉兴趣强弱；覆盖 B / C 端与蓝领 / 白领场景。
-- **相似职位召回：** 5 代迭代（ALS → 内容相似 → 融合 → Job2Vec 属性）；V2 相对 V1 人均开聊 +23%、Add_UV +20%，V4 相对 V2 人均开聊 **+48%**、Add_UV **+42%**、Newget_UV +40%，无相似结果率 35.04%→12.27%。
+- **相似职位召回：** 5 期迭代（ALS → 内容相似 → 融合 → Job2Vec 属性）；V2 相对 V1 人均开聊 +23%、Add_UV +20%，V4 相对 V2 人均开聊 **+48%**、Add_UV **+42%**、Newget_UV +40%，无相似结果率 35.04%→12.27%。
 - **Item2Vec / Swing 召回：** Item2Vec—Job2Vec、Item2Vec—Expect2Vec 在蓝领全量与 S0 细分场景分别全量，Swing 覆盖 B / C 端与蓝领 / 白领；Item2Vec—Job2Vec 全蓝领 查看 +3.79% / 开聊 +4.71% / 回复 +7.67% / 达成 **+8.99%**、刷列表拒绝率 −7.5%，S0 场景 开聊 **+23.33%** / 回复 +50.61% / 达成 +34.15%；Item2Vec—Expect2Vec 全蓝领 开聊 +2.26% / 达成 +3.37%；Swing 回复 **+10.33%** / 达成 **+10.08%**（强显著）、刷列表拒绝率 −20.09%、开聊→达成 +9.23%。
 
 ---
