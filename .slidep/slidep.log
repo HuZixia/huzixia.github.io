@@ -1,0 +1,3 @@
+=== boot pid=25124 ts=2026-12-24 22:51:44.868 cwd=d:\develop\huzixia.github.io argv=C:\Users\huzixia\.workbuddy-ai\binaries\node\versions\22.23.4-6\node_modules\@tencent\slidep\dist\index.js inspect C:/Users/huzixia/Desktop/PPT/2019年12月项目总结.pptx --out C:/Users/huzixia/AppData/Local/Temp/pptx_read/slides.md ===
+[2026-12-24 22:51:44.853] [INFO ] [pid=25124] [editor-client] open send url=http://127.0.0.1:39099/t/96f827b504b966bb617fc3f3de9a245af02949b8dc30f515380c11797342328f/localapi/open filePath=C:\Users\huzixia\Desktop\PPT\2019年12月项目总结.pptx
+[2026-12-24 22:51:46.248] [INFO ] [pid=25124] [editor-client] open ok fileId=530DA8A5 fileType=slide filePath=C:\Users\huzixia\Desktop\PPT\2019年12月项目总结.pptx ms=1336
