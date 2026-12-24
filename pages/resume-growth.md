@@ -234,17 +234,25 @@ p { margin-bottom: 0.8em; }
 
 ---
 
-### 项目三：排序、召回与样本特征
+### 项目三：精排模型迭代
 
-- **排序模型迭代：** XGBoost → DeepFM → PLE 多目标（6444 全量）→ Pairwise（4 轮迭代，5636 全量）→ DeepFM + Sequence + Focal Loss（4430 全量）→ TFRA 动态嵌入（11160 / 10857 / 10838 人群实验）；以请求级 GAUC + 位置敏感 MAP / TOPN 拟合线上。
+- **项目技术：** XGBoost + DeepFM + PLE + Pairwise + TFRA 动态嵌入 + Focal Loss + Sequence（avg pooling / attention）
+- **模型迭代：** XGBoost → DeepFM → PLE 多目标（6444 全量）→ Pairwise（4 轮迭代，5636 全量）→ DeepFM + Sequence + Focal Loss（4430 全量）→ TFRA 动态嵌入（11160 / 10857 / 10838 人群实验）；以请求级 GAUC + 位置敏感 MAP / TOPN 拟合线上。
 - **线上效果：** 蓝领 F1 四期迭代 —— 2268 人均查看 **+10.31%** / 达成 **+8.38%**（拒绝 / 达成 −11.09%），3074 开聊 +3.50% / 达成 +6.31%，3392 开聊 +5.16% / 达成 +6.87%，3394 中小城市 达成 +6.43%；标签细化（4811）开聊 **+6.91%** / 达成 +2.35%；模型日更（XGBoost 全量 / DeepFM 增量）线上漏斗 +2%。
-- **召回：** ALS / Content / Item2Vec（Job2Vec / Expect2Vec）/ Swing / Mind / U2U2I / U2I2I / UserCF / ItemCF / 策略召回，5 代迭代全量上线，覆盖 B/C 端与蓝领 / 白领场景。
 - **样本与特征：** 特征 295 → 190 → 216，累计挖掘 1500+（店长直聘二期 643、C 端线上 227）；样本权重 list:det:add:chat:succ = 1:1:3:9:27:81，引入拒绝样本后 1:1:3:9:27:170:70（3074）→ 190:60（3392）→ 1:1:3:9:35:200:100（3394）。
 - **工程保障：** 模型分数一致性校验（灰度 trace + 小时级例行校验，定位特征默认值 / 配置错位导致的线上线下不一致）；特征监控（小时级零值 / 默认值 / null / 异常值率报警）。
 
 ---
 
-### 项目四：用户召回与系统消息触达
+### 项目四：推荐召回（Item2Vec / Swing / 相似职位）
+
+- **项目技术：** ALS / Content / Item2Vec / Swing / Mind / U2U2I / U2I2I / UserCF / ItemCF / 词包策略召回
+- **召回策略：** Item2Vec（Job2Vec / Expect2Vec，开聊序列构造样本、职位特征 embedding 求均值）、Swing、U2U2I / U2I2I、词包策略召回；覆盖 B/C 端与蓝领 / 白领场景。
+- **效果：** Job2Vec（6578 / 5725 全量）、Expect2Vec（7596 / 9615 全量）、Swing（10847 全量）；相似职位 ALS / Content 融合 V4 相对 V2 人均开聊 **+48%**、Add_UV **+42%**。
+
+---
+
+### 项目五：用户召回与系统消息触达
 
 - **项目简介：** 面向不活跃 Boss / geek 的主动召回与系统触达：先筛出待激活人群，再经召回与 GBDT 排序选出最优对象，以系统主动推送方式触达用户，提升 DAU、互动与达成。
 - **职责描述：**
